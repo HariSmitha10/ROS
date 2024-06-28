@@ -1,0 +1,2 @@
+kira
+-DCATKIN_DEVEL_PREFIX=/home/hari/edhitha_ws/devel -DCMAKE_INSTALL_PREFIX=/home/hari/edhitha_ws/install -G Unix Makefiles
