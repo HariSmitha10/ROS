@@ -135,6 +135,8 @@ include_directories(
 ## With catkin_make all packages are built within a single CMake context
 ## The recommended prefix ensures that target names across packages don't collide
 add_executable(heartbeat_node src/heartbeat.cpp)
+add_executable(change_mode_node src/change_mode.cpp)
+add_executable(get_mode_node src/get_mode.cpp)
 
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
@@ -145,9 +147,17 @@ add_executable(heartbeat_node src/heartbeat.cpp)
 ## Add cmake target dependencies of the executable
 ## same as for the library above
 add_dependencies(heartbeat_node ${heartbeat_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(change_mode_node ${change_mode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(get_mode_node ${get_mode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
 ## Specify libraries to link a library or executable target against
 target_link_libraries(heartbeat_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(change_mode_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(get_mode_node
   ${catkin_LIBRARIES}
 )
 
@@ -168,6 +178,12 @@ target_link_libraries(heartbeat_node
 ## Mark executables for installation
 ## See http://docs.ros.org/melodic/api/catkin/html/howto/format1/building_executables.html
 install(TARGETS heartbeat_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS change_mode_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS get_mode_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
 

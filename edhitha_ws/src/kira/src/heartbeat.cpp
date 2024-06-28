@@ -1,31 +1,19 @@
 #include <ros/ros.h>
 #include <mavros_msgs/State.h>
 
-void heartbeatCallback(const mavros_msgs::State::ConstPtr& msg) {
-    // Log the mode status
-    if (msg->mode == "GUIDED") {
-        ROS_INFO("Mode: GUIDED");
-    } else if (msg->mode == "LOITER") {
-        ROS_INFO("Mode: LOITER");
-    } else if (msg->mode == "STABILIZE") {
-        ROS_INFO("Mode: STABILIZE");
-    } else {
-        ROS_INFO("Mode: %s", msg->mode.c_str());
-    }
-
-    // Log the arm status
-    if (msg->armed) {
-        ROS_INFO("Status: ARMED");
-    } else {
-        ROS_INFO("Status: DISARMED");
-    }
+void stateCallback(const mavros_msgs::State::ConstPtr& msg) {
+    ROS_INFO("Heartbeat received: [connected: %s, armed: %s, guided: %s, mode: %s]",
+             msg->connected ? "true" : "false",
+             msg->armed ? "true" : "false",
+             msg->guided ? "true" : "false",
+             msg->mode.c_str());
 }
 
 int main(int argc, char **argv) {
     ros::init(argc, argv, "heartbeat_listener");
     ros::NodeHandle nh;
 
-    ros::Subscriber sub = nh.subscribe("/mavros/state", 10, heartbeatCallback);
+    ros::Subscriber state_sub = nh.subscribe<mavros_msgs::State>("mavros/state", 10, stateCallback);
 
     ros::spin();
 

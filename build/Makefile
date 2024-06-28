@@ -324,6 +324,19 @@ geographic_msgs_generate_messages_lisp/fast:
 .PHONY : geographic_msgs_generate_messages_lisp/fast
 
 #=============================================================================
+# Target rules for targets named change_mode_node
+
+# Build rule for target.
+change_mode_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 change_mode_node
+.PHONY : change_mode_node
+
+# fast build rule for target.
+change_mode_node/fast:
+	$(MAKE) -f CMakeFiles/change_mode_node.dir/build.make CMakeFiles/change_mode_node.dir/build
+.PHONY : change_mode_node/fast
+
+#=============================================================================
 # Target rules for targets named geographic_msgs_generate_messages_eus
 
 # Build rule for target.
@@ -335,6 +348,19 @@ geographic_msgs_generate_messages_eus: cmake_check_build_system
 geographic_msgs_generate_messages_eus/fast:
 	$(MAKE) -f CMakeFiles/geographic_msgs_generate_messages_eus.dir/build.make CMakeFiles/geographic_msgs_generate_messages_eus.dir/build
 .PHONY : geographic_msgs_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named get_mode_node
+
+# Build rule for target.
+get_mode_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 get_mode_node
+.PHONY : get_mode_node
+
+# fast build rule for target.
+get_mode_node/fast:
+	$(MAKE) -f CMakeFiles/get_mode_node.dir/build.make CMakeFiles/get_mode_node.dir/build
+.PHONY : get_mode_node/fast
 
 #=============================================================================
 # Target rules for targets named geographic_msgs_generate_messages_cpp
@@ -817,6 +843,60 @@ gtest/fast:
 	$(MAKE) -f gtest/googletest/CMakeFiles/gtest.dir/build.make gtest/googletest/CMakeFiles/gtest.dir/build
 .PHONY : gtest/fast
 
+src/change_mode.o: src/change_mode.cpp.o
+
+.PHONY : src/change_mode.o
+
+# target to build an object file
+src/change_mode.cpp.o:
+	$(MAKE) -f CMakeFiles/change_mode_node.dir/build.make CMakeFiles/change_mode_node.dir/src/change_mode.cpp.o
+.PHONY : src/change_mode.cpp.o
+
+src/change_mode.i: src/change_mode.cpp.i
+
+.PHONY : src/change_mode.i
+
+# target to preprocess a source file
+src/change_mode.cpp.i:
+	$(MAKE) -f CMakeFiles/change_mode_node.dir/build.make CMakeFiles/change_mode_node.dir/src/change_mode.cpp.i
+.PHONY : src/change_mode.cpp.i
+
+src/change_mode.s: src/change_mode.cpp.s
+
+.PHONY : src/change_mode.s
+
+# target to generate assembly for a file
+src/change_mode.cpp.s:
+	$(MAKE) -f CMakeFiles/change_mode_node.dir/build.make CMakeFiles/change_mode_node.dir/src/change_mode.cpp.s
+.PHONY : src/change_mode.cpp.s
+
+src/get_mode.o: src/get_mode.cpp.o
+
+.PHONY : src/get_mode.o
+
+# target to build an object file
+src/get_mode.cpp.o:
+	$(MAKE) -f CMakeFiles/get_mode_node.dir/build.make CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o
+.PHONY : src/get_mode.cpp.o
+
+src/get_mode.i: src/get_mode.cpp.i
+
+.PHONY : src/get_mode.i
+
+# target to preprocess a source file
+src/get_mode.cpp.i:
+	$(MAKE) -f CMakeFiles/get_mode_node.dir/build.make CMakeFiles/get_mode_node.dir/src/get_mode.cpp.i
+.PHONY : src/get_mode.cpp.i
+
+src/get_mode.s: src/get_mode.cpp.s
+
+.PHONY : src/get_mode.s
+
+# target to generate assembly for a file
+src/get_mode.cpp.s:
+	$(MAKE) -f CMakeFiles/get_mode_node.dir/build.make CMakeFiles/get_mode_node.dir/src/get_mode.cpp.s
+.PHONY : src/get_mode.cpp.s
+
 src/heartbeat.o: src/heartbeat.cpp.o
 
 .PHONY : src/heartbeat.o
@@ -866,8 +946,10 @@ help:
 	@echo "... uuid_msgs_generate_messages_py"
 	@echo "... sensor_msgs_generate_messages_cpp"
 	@echo "... geographic_msgs_generate_messages_lisp"
+	@echo "... change_mode_node"
 	@echo "... geographic_msgs_generate_messages_eus"
 	@echo "... install/strip"
+	@echo "... get_mode_node"
 	@echo "... geographic_msgs_generate_messages_cpp"
 	@echo "... mavros_msgs_generate_messages_nodejs"
 	@echo "... edit_cache"
@@ -907,6 +989,12 @@ help:
 	@echo "... gmock"
 	@echo "... gtest_main"
 	@echo "... gtest"
+	@echo "... src/change_mode.o"
+	@echo "... src/change_mode.i"
+	@echo "... src/change_mode.s"
+	@echo "... src/get_mode.o"
+	@echo "... src/get_mode.i"
+	@echo "... src/get_mode.s"
 	@echo "... src/heartbeat.o"
 	@echo "... src/heartbeat.i"
 	@echo "... src/heartbeat.s"

@@ -8,6 +8,8 @@
 
 # modified environment variables
 export CMAKE_PREFIX_PATH="/home/hari/ROS/build/devel:$CMAKE_PREFIX_PATH"
+export LD_LIBRARY_PATH="/home/hari/ROS/build/devel/lib:$LD_LIBRARY_PATH"
+export PKG_CONFIG_PATH="/home/hari/ROS/build/devel/lib/pkgconfig:$PKG_CONFIG_PATH"
 export PWD='/home/hari/ROS/build'
 export ROSLISP_PACKAGE_DIRECTORIES="/home/hari/ROS/build/devel/share/common-lisp:$ROSLISP_PACKAGE_DIRECTORIES"
 export ROS_PACKAGE_PATH="/home/hari/ROS/edhitha_ws/src/kira:$ROS_PACKAGE_PATH"

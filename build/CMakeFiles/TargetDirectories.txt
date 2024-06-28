@@ -14,8 +14,10 @@
 /home/hari/ROS/build/CMakeFiles/uuid_msgs_generate_messages_py.dir
 /home/hari/ROS/build/CMakeFiles/sensor_msgs_generate_messages_cpp.dir
 /home/hari/ROS/build/CMakeFiles/geographic_msgs_generate_messages_lisp.dir
+/home/hari/ROS/build/CMakeFiles/change_mode_node.dir
 /home/hari/ROS/build/CMakeFiles/geographic_msgs_generate_messages_eus.dir
 /home/hari/ROS/build/CMakeFiles/install/strip.dir
+/home/hari/ROS/build/CMakeFiles/get_mode_node.dir
 /home/hari/ROS/build/CMakeFiles/geographic_msgs_generate_messages_cpp.dir
 /home/hari/ROS/build/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir
 /home/hari/ROS/build/CMakeFiles/edit_cache.dir

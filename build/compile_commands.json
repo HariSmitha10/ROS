@@ -5,6 +5,16 @@
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/heartbeat.cpp"
 },
 {
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp  -g   -o CMakeFiles/change_mode_node.dir/src/change_mode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/change_mode.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/change_mode.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp  -g   -o CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/get_mode.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/get_mode.cpp"
+},
+{
   "directory": "/home/hari/ROS/build/gtest/googlemock",
   "command": "/usr/lib/ccache/c++  -DGTEST_CREATE_SHARED_LIBRARY=1 -Dgmock_main_EXPORTS -isystem /usr/src/googletest/googlemock/include -isystem /usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest  -g -fPIC   -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -DGTEST_HAS_PTHREAD=1 -std=c++11 -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /usr/src/googletest/googlemock/src/gmock_main.cc",
   "file": "/usr/src/googletest/googlemock/src/gmock_main.cc"
