@@ -9,6 +9,7 @@
     <arg name="log_output" default="screen" />
     <arg name="fcu_protocol" default="v2.0" />
     <arg name="respawn_mavros" default="false" />
+    <arg name="waypoint_file" default="/home/hari/edhitha_ws/src/kira/src/Random.waypoints" />
 
     <include file="$(find mavros)/launch/node.launch">
         <arg name="pluginlists_yaml" value="$(find mavros)/launch/apm_pluginlists.yaml" />
@@ -22,5 +23,11 @@
         <arg name="fcu_protocol" value="$(arg fcu_protocol)" />
         <arg name="respawn_mavros" value="$(arg respawn_mavros)" />
     </include>
-</launch>
 
+    <!-- Add the waypoint and camera nodes -->
+    <node pkg="kira" type="camera_node" name="camera_node" output="screen" />
+
+    <node pkg="kira" type="waypoint_node" name="waypoint_node" output="screen">
+        <param name="waypoint_file" value="$(arg waypoint_file)" />
+    </node>
+</launch>

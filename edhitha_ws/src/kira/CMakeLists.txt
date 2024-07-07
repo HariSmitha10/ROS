@@ -9,10 +9,16 @@ project(kira)
 ## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
   mavros_msgs
-  rospy
   std_msgs
   roscpp
+  rospy
+  sensor_msgs
+  cv_bridge
+  std_srvs
+  image_transport
 )
+
+find_package(OpenCV REQUIRED)
 
 ## System dependencies are found with CMake's conventions
 # find_package(Boost REQUIRED COMPONENTS system)
@@ -106,7 +112,7 @@ find_package(catkin REQUIRED COMPONENTS
 catkin_package(
 #  INCLUDE_DIRS include
 #  LIBRARIES kira
-#  CATKIN_DEPENDS mavros_msgs roscpp
+  CATKIN_DEPENDS mavros_msgs roscpp std_msgs sensor_msgs cv_bridge std_srvs image_transport
 #  DEPENDS system_lib
 )
 
@@ -119,6 +125,7 @@ catkin_package(
 include_directories(
 # include
   ${catkin_INCLUDE_DIRS}
+  ${OpenCV_INCLUDE_DIRS}
 )
 
 ## Declare a C++ library
@@ -137,6 +144,12 @@ include_directories(
 add_executable(heartbeat_node src/heartbeat.cpp)
 add_executable(change_mode_node src/change_mode.cpp)
 add_executable(get_mode_node src/get_mode.cpp)
+add_executable(upload_node src/upload.cpp)
+add_executable(convertupload_node src/convertupload.cpp)
+add_executable(basic_node src/basic.cpp)
+add_executable(takeoff_node src/takeoff.cpp)
+add_executable(waypoint_node src/waypoint.cpp)
+add_executable(camera_node src/camera.cpp)
 
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
@@ -149,6 +162,12 @@ add_executable(get_mode_node src/get_mode.cpp)
 add_dependencies(heartbeat_node ${heartbeat_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(change_mode_node ${change_mode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(get_mode_node ${get_mode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(upload_node ${upload_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(convertupload_node ${convertupload_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(basic_node ${basic_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(takeoff_node ${takeoff_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(waypoint_node ${waypoint_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(camera_node ${camera_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
 ## Specify libraries to link a library or executable target against
 target_link_libraries(heartbeat_node
@@ -158,6 +177,24 @@ target_link_libraries(change_mode_node
   ${catkin_LIBRARIES}
 )
 target_link_libraries(get_mode_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(upload_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(convertupload_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(basic_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(takeoff_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(waypoint_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(camera_node
   ${catkin_LIBRARIES}
 )
 
@@ -184,6 +221,24 @@ install(TARGETS change_mode_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
 install(TARGETS get_mode_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS upload_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS convertupload_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS basic_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS takeoff_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS waypoint_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS camera_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
 

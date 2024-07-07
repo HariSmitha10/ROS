@@ -5,4 +5,4 @@ Description: Description of kira
 Version: 0.0.0
 Cflags: 
 Libs: -L${prefix}/lib 
-Requires: 
+Requires: mavros_msgs roscpp std_msgs sensor_msgs cv_bridge std_srvs image_transport
