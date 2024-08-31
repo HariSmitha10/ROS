@@ -141,11 +141,13 @@ kira/all: kira/CMakeFiles/changemode_node.dir/all
 kira/all: kira/CMakeFiles/get_mode_node.dir/all
 kira/all: kira/CMakeFiles/change_mode_node.dir/all
 kira/all: kira/CMakeFiles/waypoint_node.dir/all
+kira/all: kira/CMakeFiles/rtl_node.dir/all
 kira/all: kira/CMakeFiles/convertupload_node.dir/all
 kira/all: kira/CMakeFiles/upload_node.dir/all
 kira/all: kira/CMakeFiles/heartbeat_node.dir/all
 kira/all: kira/CMakeFiles/basic_node.dir/all
-kira/all: kira/CMakeFiles/camera_node.dir/all
+kira/all: kira/CMakeFiles/waypoints_node.dir/all
+kira/all: kira/CMakeFiles/camtrig_node.dir/all
 
 .PHONY : kira/all
 
@@ -165,6 +167,7 @@ kira/clean: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/clean
 kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/clean
 kira/clean: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/clean
+kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
 kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
 kira/clean: kira/CMakeFiles/changemode_node.dir/clean
 kira/clean: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/clean
@@ -188,6 +191,7 @@ kira/clean: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/waypoint_node.dir/clean
 kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/clean
+kira/clean: kira/CMakeFiles/rtl_node.dir/clean
 kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/clean
 kira/clean: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/clean
@@ -208,8 +212,8 @@ kira/clean: kira/CMakeFiles/heartbeat_node.dir/clean
 kira/clean: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/basic_node.dir/clean
-kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
-kira/clean: kira/CMakeFiles/camera_node.dir/clean
+kira/clean: kira/CMakeFiles/waypoints_node.dir/clean
+kira/clean: kira/CMakeFiles/camtrig_node.dir/clean
 
 .PHONY : kira/clean
 
@@ -497,6 +501,7 @@ kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -532,10 +537,9 @@ kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=23,24 "Built target takeoff_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=25,26 "Built target takeoff_node"
 .PHONY : kira/CMakeFiles/takeoff_node.dir/all
 
 # Build rule for subdir invocation for target.
@@ -772,6 +776,33 @@ kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/clean:
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/clean
 
 #=============================================================================
+# Target rules for target kira/CMakeFiles/geometry_msgs_generate_messages_py.dir
+
+# All Build rule for target.
+kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all:
+	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/depend
+	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_py"
+.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+geometry_msgs_generate_messages_py: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+.PHONY : geometry_msgs_generate_messages_py
+
+# clean rule for target.
+kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
+.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
+
+#=============================================================================
 # Target rules for target kira/CMakeFiles/sensor_msgs_generate_messages_py.dir
 
 # All Build rule for target.
@@ -811,6 +842,7 @@ kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_srvs_generate_messa
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -846,7 +878,6 @@ kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_srvs_generate_messa
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=7,8 "Built target changemode_node"
@@ -1125,6 +1156,7 @@ kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_message
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -1160,7 +1192,6 @@ kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_message
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=11,12 "Built target get_mode_node"
@@ -1277,6 +1308,7 @@ kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_mess
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -1312,7 +1344,6 @@ kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_mess
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=5,6 "Built target change_mode_node"
@@ -1483,6 +1514,7 @@ kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_srvs_generate_message
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -1518,10 +1550,9 @@ kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_srvs_generate_message
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=27,28 "Built target waypoint_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=29,30 "Built target waypoint_node"
 .PHONY : kira/CMakeFiles/waypoint_node.dir/all
 
 # Build rule for subdir invocation for target.
@@ -1567,6 +1598,77 @@ geometry_msgs_generate_messages_cpp: kira/CMakeFiles/geometry_msgs_generate_mess
 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/clean:
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/clean
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/clean
+
+#=============================================================================
+# Target rules for target kira/CMakeFiles/rtl_node.dir
+
+# All Build rule for target.
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+	$(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/depend
+	$(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=23,24 "Built target rtl_node"
+.PHONY : kira/CMakeFiles/rtl_node.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/rtl_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rtl_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/rtl_node.dir/rule
+
+# Convenience name for target.
+rtl_node: kira/CMakeFiles/rtl_node.dir/rule
+
+.PHONY : rtl_node
+
+# clean rule for target.
+kira/CMakeFiles/rtl_node.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/clean
+.PHONY : kira/CMakeFiles/rtl_node.dir/clean
 
 #=============================================================================
 # Target rules for target kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir
@@ -1851,6 +1953,7 @@ kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_srvs_generate_me
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -1886,7 +1989,6 @@ kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_srvs_generate_me
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=9,10 "Built target convertupload_node"
@@ -1949,6 +2051,7 @@ kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -1984,10 +2087,9 @@ kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=25,26 "Built target upload_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=27,28 "Built target upload_node"
 .PHONY : kira/CMakeFiles/upload_node.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2101,6 +2203,7 @@ kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_srvs_generate_messag
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -2136,7 +2239,6 @@ kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_srvs_generate_messag
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=21,22 "Built target heartbeat_node"
@@ -2226,6 +2328,7 @@ kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_c
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
@@ -2261,7 +2364,6 @@ kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_n
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=1,2 "Built target basic_node"
@@ -2285,102 +2387,146 @@ kira/CMakeFiles/basic_node.dir/clean:
 .PHONY : kira/CMakeFiles/basic_node.dir/clean
 
 #=============================================================================
-# Target rules for target kira/CMakeFiles/geometry_msgs_generate_messages_py.dir
+# Target rules for target kira/CMakeFiles/waypoints_node.dir
 
 # All Build rule for target.
-kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all:
-	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/depend
-	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_py"
-.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+	$(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/depend
+	$(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=31,32 "Built target waypoints_node"
+.PHONY : kira/CMakeFiles/waypoints_node.dir/all
 
 # Build rule for subdir invocation for target.
-kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule: cmake_check_build_system
+kira/CMakeFiles/waypoints_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoints_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+.PHONY : kira/CMakeFiles/waypoints_node.dir/rule
 
 # Convenience name for target.
-geometry_msgs_generate_messages_py: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+waypoints_node: kira/CMakeFiles/waypoints_node.dir/rule
 
-.PHONY : geometry_msgs_generate_messages_py
+.PHONY : waypoints_node
 
 # clean rule for target.
-kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean:
-	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
-.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
+kira/CMakeFiles/waypoints_node.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/clean
+.PHONY : kira/CMakeFiles/waypoints_node.dir/clean
 
 #=============================================================================
-# Target rules for target kira/CMakeFiles/camera_node.dir
+# Target rules for target kira/CMakeFiles/camtrig_node.dir
 
 # All Build rule for target.
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-kira/CMakeFiles/camera_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-	$(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/depend
-	$(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=3,4 "Built target camera_node"
-.PHONY : kira/CMakeFiles/camera_node.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/depend
+	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=3,4 "Built target camtrig_node"
+.PHONY : kira/CMakeFiles/camtrig_node.dir/all
 
 # Build rule for subdir invocation for target.
-kira/CMakeFiles/camera_node.dir/rule: cmake_check_build_system
+kira/CMakeFiles/camtrig_node.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
-	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camera_node.dir/all
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camtrig_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-.PHONY : kira/CMakeFiles/camera_node.dir/rule
+.PHONY : kira/CMakeFiles/camtrig_node.dir/rule
 
 # Convenience name for target.
-camera_node: kira/CMakeFiles/camera_node.dir/rule
+camtrig_node: kira/CMakeFiles/camtrig_node.dir/rule
 
-.PHONY : camera_node
+.PHONY : camtrig_node
 
 # clean rule for target.
-kira/CMakeFiles/camera_node.dir/clean:
-	$(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/clean
-.PHONY : kira/CMakeFiles/camera_node.dir/clean
+kira/CMakeFiles/camtrig_node.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/clean
+.PHONY : kira/CMakeFiles/camtrig_node.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

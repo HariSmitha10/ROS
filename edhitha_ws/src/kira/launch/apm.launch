@@ -24,10 +24,4 @@
         <arg name="respawn_mavros" value="$(arg respawn_mavros)" />
     </include>
 
-    <!-- Add the waypoint and camera nodes -->
-    <node pkg="kira" type="camera_node" name="camera_node" output="screen" />
-
-    <node pkg="kira" type="waypoint_node" name="waypoint_node" output="screen">
-        <param name="waypoint_file" value="$(arg waypoint_file)" />
-    </node>
 </launch>

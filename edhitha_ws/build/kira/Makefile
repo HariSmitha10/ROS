@@ -92,6 +92,27 @@ install/fast: preinstall/fast
 	/usr/bin/cmake -P cmake_install.cmake
 .PHONY : install/fast
 
+# Special rule for the target list_install_components
+list_install_components:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"Unspecified\""
+.PHONY : list_install_components
+
+# Special rule for the target list_install_components
+list_install_components/fast: list_install_components
+
+.PHONY : list_install_components/fast
+
+# Special rule for the target rebuild_cache
+rebuild_cache:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake to regenerate build system..."
+	/usr/bin/cmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+.PHONY : rebuild_cache
+
+# Special rule for the target rebuild_cache
+rebuild_cache/fast: rebuild_cache
+
+.PHONY : rebuild_cache/fast
+
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "No interactive CMake dialog available..."
@@ -113,27 +134,6 @@ test:
 test/fast: test
 
 .PHONY : test/fast
-
-# Special rule for the target rebuild_cache
-rebuild_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake to regenerate build system..."
-	/usr/bin/cmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
-.PHONY : rebuild_cache
-
-# Special rule for the target rebuild_cache
-rebuild_cache/fast: rebuild_cache
-
-.PHONY : rebuild_cache/fast
-
-# Special rule for the target list_install_components
-list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"Unspecified\""
-.PHONY : list_install_components
-
-# Special rule for the target list_install_components
-list_install_components/fast: list_install_components
-
-.PHONY : list_install_components/fast
 
 # The main all target
 all: cmake_check_build_system
@@ -316,6 +316,21 @@ geographic_msgs_generate_messages_py: kira/CMakeFiles/geographic_msgs_generate_m
 geographic_msgs_generate_messages_py/fast:
 	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build
 .PHONY : geographic_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+geometry_msgs_generate_messages_py: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+.PHONY : geometry_msgs_generate_messages_py
+
+# fast build rule for target.
+geometry_msgs_generate_messages_py/fast:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+.PHONY : geometry_msgs_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule:
@@ -663,6 +678,21 @@ geometry_msgs_generate_messages_cpp/fast:
 .PHONY : geometry_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
+kira/CMakeFiles/rtl_node.dir/rule:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rtl_node.dir/rule
+.PHONY : kira/CMakeFiles/rtl_node.dir/rule
+
+# Convenience name for target.
+rtl_node: kira/CMakeFiles/rtl_node.dir/rule
+
+.PHONY : rtl_node
+
+# fast build rule for target.
+rtl_node/fast:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/build
+.PHONY : rtl_node/fast
+
+# Convenience name for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule:
 	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
@@ -963,34 +993,34 @@ basic_node/fast:
 .PHONY : basic_node/fast
 
 # Convenience name for target.
-kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+kira/CMakeFiles/waypoints_node.dir/rule:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoints_node.dir/rule
+.PHONY : kira/CMakeFiles/waypoints_node.dir/rule
 
 # Convenience name for target.
-geometry_msgs_generate_messages_py: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+waypoints_node: kira/CMakeFiles/waypoints_node.dir/rule
 
-.PHONY : geometry_msgs_generate_messages_py
+.PHONY : waypoints_node
 
 # fast build rule for target.
-geometry_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-.PHONY : geometry_msgs_generate_messages_py/fast
+waypoints_node/fast:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/build
+.PHONY : waypoints_node/fast
 
 # Convenience name for target.
-kira/CMakeFiles/camera_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camera_node.dir/rule
-.PHONY : kira/CMakeFiles/camera_node.dir/rule
+kira/CMakeFiles/camtrig_node.dir/rule:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camtrig_node.dir/rule
+.PHONY : kira/CMakeFiles/camtrig_node.dir/rule
 
 # Convenience name for target.
-camera_node: kira/CMakeFiles/camera_node.dir/rule
+camtrig_node: kira/CMakeFiles/camtrig_node.dir/rule
 
-.PHONY : camera_node
+.PHONY : camtrig_node
 
 # fast build rule for target.
-camera_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/build
-.PHONY : camera_node/fast
+camtrig_node/fast:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
+.PHONY : camtrig_node/fast
 
 src/basic.o: src/basic.cpp.o
 
@@ -1019,32 +1049,32 @@ src/basic.cpp.s:
 	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.s
 .PHONY : src/basic.cpp.s
 
-src/camera.o: src/camera.cpp.o
+src/camtrig.o: src/camtrig.cpp.o
 
-.PHONY : src/camera.o
+.PHONY : src/camtrig.o
 
 # target to build an object file
-src/camera.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/src/camera.cpp.o
-.PHONY : src/camera.cpp.o
+src/camtrig.cpp.o:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.o
+.PHONY : src/camtrig.cpp.o
 
-src/camera.i: src/camera.cpp.i
+src/camtrig.i: src/camtrig.cpp.i
 
-.PHONY : src/camera.i
+.PHONY : src/camtrig.i
 
 # target to preprocess a source file
-src/camera.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/src/camera.cpp.i
-.PHONY : src/camera.cpp.i
+src/camtrig.cpp.i:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.i
+.PHONY : src/camtrig.cpp.i
 
-src/camera.s: src/camera.cpp.s
+src/camtrig.s: src/camtrig.cpp.s
 
-.PHONY : src/camera.s
+.PHONY : src/camtrig.s
 
 # target to generate assembly for a file
-src/camera.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/src/camera.cpp.s
-.PHONY : src/camera.cpp.s
+src/camtrig.cpp.s:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.s
+.PHONY : src/camtrig.cpp.s
 
 src/change_mode.o: src/change_mode.cpp.o
 
@@ -1181,6 +1211,33 @@ src/heartbeat.cpp.s:
 	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.s
 .PHONY : src/heartbeat.cpp.s
 
+src/rtl.o: src/rtl.cpp.o
+
+.PHONY : src/rtl.o
+
+# target to build an object file
+src/rtl.cpp.o:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.o
+.PHONY : src/rtl.cpp.o
+
+src/rtl.i: src/rtl.cpp.i
+
+.PHONY : src/rtl.i
+
+# target to preprocess a source file
+src/rtl.cpp.i:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.i
+.PHONY : src/rtl.cpp.i
+
+src/rtl.s: src/rtl.cpp.s
+
+.PHONY : src/rtl.s
+
+# target to generate assembly for a file
+src/rtl.cpp.s:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.s
+.PHONY : src/rtl.cpp.s
+
 src/takeoff.o: src/takeoff.cpp.o
 
 .PHONY : src/takeoff.o
@@ -1262,6 +1319,33 @@ src/waypoint.cpp.s:
 	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s
 .PHONY : src/waypoint.cpp.s
 
+src/waypoints.o: src/waypoints.cpp.o
+
+.PHONY : src/waypoints.o
+
+# target to build an object file
+src/waypoints.cpp.o:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.o
+.PHONY : src/waypoints.cpp.o
+
+src/waypoints.i: src/waypoints.cpp.i
+
+.PHONY : src/waypoints.i
+
+# target to preprocess a source file
+src/waypoints.cpp.i:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.i
+.PHONY : src/waypoints.cpp.i
+
+src/waypoints.s: src/waypoints.cpp.s
+
+.PHONY : src/waypoints.s
+
+# target to generate assembly for a file
+src/waypoints.cpp.s:
+	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.s
+.PHONY : src/waypoints.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -1271,6 +1355,8 @@ help:
 	@echo "... install/strip"
 	@echo "... install/local"
 	@echo "... install"
+	@echo "... list_install_components"
+	@echo "... rebuild_cache"
 	@echo "... roscpp_generate_messages_cpp"
 	@echo "... takeoff_node"
 	@echo "... std_msgs_generate_messages_lisp"
@@ -1281,6 +1367,7 @@ help:
 	@echo "... sensor_msgs_generate_messages_eus"
 	@echo "... sensor_msgs_generate_messages_lisp"
 	@echo "... geographic_msgs_generate_messages_py"
+	@echo "... geometry_msgs_generate_messages_py"
 	@echo "... sensor_msgs_generate_messages_py"
 	@echo "... changemode_node"
 	@echo "... mavros_msgs_generate_messages_cpp"
@@ -1306,11 +1393,11 @@ help:
 	@echo "... geometry_msgs_generate_messages_nodejs"
 	@echo "... waypoint_node"
 	@echo "... geometry_msgs_generate_messages_cpp"
+	@echo "... rtl_node"
 	@echo "... geometry_msgs_generate_messages_lisp"
 	@echo "... uuid_msgs_generate_messages_cpp"
 	@echo "... uuid_msgs_generate_messages_eus"
 	@echo "... roscpp_generate_messages_eus"
-	@echo "... rebuild_cache"
 	@echo "... roscpp_generate_messages_lisp"
 	@echo "... roscpp_generate_messages_py"
 	@echo "... geographic_msgs_generate_messages_lisp"
@@ -1327,15 +1414,14 @@ help:
 	@echo "... geographic_msgs_generate_messages_cpp"
 	@echo "... rosgraph_msgs_generate_messages_nodejs"
 	@echo "... basic_node"
-	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... camera_node"
-	@echo "... list_install_components"
+	@echo "... waypoints_node"
+	@echo "... camtrig_node"
 	@echo "... src/basic.o"
 	@echo "... src/basic.i"
 	@echo "... src/basic.s"
-	@echo "... src/camera.o"
-	@echo "... src/camera.i"
-	@echo "... src/camera.s"
+	@echo "... src/camtrig.o"
+	@echo "... src/camtrig.i"
+	@echo "... src/camtrig.s"
 	@echo "... src/change_mode.o"
 	@echo "... src/change_mode.i"
 	@echo "... src/change_mode.s"
@@ -1351,6 +1437,9 @@ help:
 	@echo "... src/heartbeat.o"
 	@echo "... src/heartbeat.i"
 	@echo "... src/heartbeat.s"
+	@echo "... src/rtl.o"
+	@echo "... src/rtl.i"
+	@echo "... src/rtl.s"
 	@echo "... src/takeoff.o"
 	@echo "... src/takeoff.i"
 	@echo "... src/takeoff.s"
@@ -1360,6 +1449,9 @@ help:
 	@echo "... src/waypoint.o"
 	@echo "... src/waypoint.i"
 	@echo "... src/waypoint.s"
+	@echo "... src/waypoints.o"
+	@echo "... src/waypoints.i"
+	@echo "... src/waypoints.s"
 .PHONY : help
 
 

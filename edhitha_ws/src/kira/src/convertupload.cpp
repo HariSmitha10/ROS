@@ -128,7 +128,7 @@ int main(int argc, char **argv)
     set_home_srv.request.current_gps = false;
     set_home_srv.request.latitude = 13.0309905;
     set_home_srv.request.longitude = 77.5654974;
-    set_home_srv.request.altitude = 250;
+    set_home_srv.request.altitude = 0;
 
     if (set_home_client.call(set_home_srv))
     {

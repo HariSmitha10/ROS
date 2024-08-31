@@ -415,6 +415,19 @@ geographic_msgs_generate_messages_py/fast:
 .PHONY : geographic_msgs_generate_messages_py/fast
 
 #=============================================================================
+# Target rules for targets named geometry_msgs_generate_messages_py
+
+# Build rule for target.
+geometry_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 geometry_msgs_generate_messages_py
+.PHONY : geometry_msgs_generate_messages_py
+
+# fast build rule for target.
+geometry_msgs_generate_messages_py/fast:
+	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+.PHONY : geometry_msgs_generate_messages_py/fast
+
+#=============================================================================
 # Target rules for targets named sensor_msgs_generate_messages_py
 
 # Build rule for target.
@@ -714,6 +727,19 @@ geometry_msgs_generate_messages_cpp/fast:
 .PHONY : geometry_msgs_generate_messages_cpp/fast
 
 #=============================================================================
+# Target rules for targets named rtl_node
+
+# Build rule for target.
+rtl_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 rtl_node
+.PHONY : rtl_node
+
+# fast build rule for target.
+rtl_node/fast:
+	$(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/build
+.PHONY : rtl_node/fast
+
+#=============================================================================
 # Target rules for targets named geometry_msgs_generate_messages_lisp
 
 # Build rule for target.
@@ -974,30 +1000,30 @@ basic_node/fast:
 .PHONY : basic_node/fast
 
 #=============================================================================
-# Target rules for targets named geometry_msgs_generate_messages_py
+# Target rules for targets named waypoints_node
 
 # Build rule for target.
-geometry_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 geometry_msgs_generate_messages_py
-.PHONY : geometry_msgs_generate_messages_py
+waypoints_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 waypoints_node
+.PHONY : waypoints_node
 
 # fast build rule for target.
-geometry_msgs_generate_messages_py/fast:
-	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-.PHONY : geometry_msgs_generate_messages_py/fast
+waypoints_node/fast:
+	$(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/build
+.PHONY : waypoints_node/fast
 
 #=============================================================================
-# Target rules for targets named camera_node
+# Target rules for targets named camtrig_node
 
 # Build rule for target.
-camera_node: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 camera_node
-.PHONY : camera_node
+camtrig_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 camtrig_node
+.PHONY : camtrig_node
 
 # fast build rule for target.
-camera_node/fast:
-	$(MAKE) -f kira/CMakeFiles/camera_node.dir/build.make kira/CMakeFiles/camera_node.dir/build
-.PHONY : camera_node/fast
+camtrig_node/fast:
+	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
+.PHONY : camtrig_node/fast
 
 # Help Target
 help:
@@ -1031,6 +1057,7 @@ help:
 	@echo "... sensor_msgs_generate_messages_eus"
 	@echo "... sensor_msgs_generate_messages_lisp"
 	@echo "... geographic_msgs_generate_messages_py"
+	@echo "... geometry_msgs_generate_messages_py"
 	@echo "... sensor_msgs_generate_messages_py"
 	@echo "... changemode_node"
 	@echo "... mavros_msgs_generate_messages_cpp"
@@ -1054,6 +1081,7 @@ help:
 	@echo "... geometry_msgs_generate_messages_nodejs"
 	@echo "... waypoint_node"
 	@echo "... geometry_msgs_generate_messages_cpp"
+	@echo "... rtl_node"
 	@echo "... geometry_msgs_generate_messages_lisp"
 	@echo "... uuid_msgs_generate_messages_cpp"
 	@echo "... uuid_msgs_generate_messages_eus"
@@ -1074,8 +1102,8 @@ help:
 	@echo "... geographic_msgs_generate_messages_cpp"
 	@echo "... rosgraph_msgs_generate_messages_nodejs"
 	@echo "... basic_node"
-	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... camera_node"
+	@echo "... waypoints_node"
+	@echo "... camtrig_node"
 .PHONY : help
 
 
