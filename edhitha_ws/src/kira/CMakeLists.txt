@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.0.2)
 project(kira)
 
 ## Compile as C++11, supported in ROS Kinetic and newer
-#add_compile_options(-std=c++11)
+# add_compile_options(-std=c++11)
 
 ## Find catkin macros and libraries
 ## if COMPONENTS list like find_package(catkin REQUIRED COMPONENTS xyz)
@@ -19,7 +19,6 @@ find_package(catkin REQUIRED COMPONENTS
 )
 
 find_package(OpenCV REQUIRED)
-find_package(Boost REQUIRED COMPONENTS filesystem)
 
 ## System dependencies are found with CMake's conventions
 # find_package(Boost REQUIRED COMPONENTS system)
@@ -111,10 +110,9 @@ find_package(Boost REQUIRED COMPONENTS filesystem)
 ## CATKIN_DEPENDS: catkin_packages dependent projects also need
 ## DEPENDS: system dependencies of this project that dependent projects also need
 catkin_package(
-  INCLUDE_DIRS include
-  LIBRARIES kira
+#  INCLUDE_DIRS include
+#  LIBRARIES kira
   CATKIN_DEPENDS mavros_msgs roscpp std_msgs sensor_msgs cv_bridge std_srvs image_transport
-  DEPENDS OpenCV Boost
 #  DEPENDS system_lib
 )
 
@@ -125,10 +123,9 @@ catkin_package(
 ## Specify additional locations of header files
 ## Your package locations should be listed before other locations
 include_directories(
-include
+# include
   ${catkin_INCLUDE_DIRS}
   ${OpenCV_INCLUDE_DIRS}
-  ${Boost_INCLUDE_DIRS}
 )
 
 ## Declare a C++ library
@@ -141,25 +138,17 @@ include
 ## either from message generation or dynamic reconfigure
 # add_dependencies(${PROJECT_NAME} ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
-set(CMAKE_CXX_STANDARD 17)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
-
-
 ## Declare a C++ executable
 ## With catkin_make all packages are built within a single CMake context
 ## The recommended prefix ensures that target names across packages don't collide
 add_executable(heartbeat_node src/heartbeat.cpp)
 add_executable(change_mode_node src/change_mode.cpp)
-add_executable(changemode_node src/changemode.cpp)
 add_executable(get_mode_node src/get_mode.cpp)
 add_executable(upload_node src/upload.cpp)
 add_executable(convertupload_node src/convertupload.cpp)
 add_executable(basic_node src/basic.cpp)
 add_executable(takeoff_node src/takeoff.cpp)
 add_executable(waypoint_node src/waypoint.cpp)
-add_executable(waypoints_node src/waypoints.cpp)
-add_executable(camtrig_node src/camtrig.cpp)
-add_executable(rtl_node src/rtl.cpp)
 
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
@@ -171,25 +160,18 @@ add_executable(rtl_node src/rtl.cpp)
 ## same as for the library above
 add_dependencies(heartbeat_node ${heartbeat_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(change_mode_node ${change_mode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
-add_dependencies(changemode_node ${changemode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(get_mode_node ${get_mode_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(upload_node ${upload_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(convertupload_node ${convertupload_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(basic_node ${basic_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(takeoff_node ${takeoff_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(waypoint_node ${waypoint_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
-add_dependencies(waypoints_node ${waypoints_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
-add_dependencies(camtrig_node ${camtrig_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
-add_dependencies(rtl_node ${rtl_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
 ## Specify libraries to link a library or executable target against
 target_link_libraries(heartbeat_node
   ${catkin_LIBRARIES}
 )
 target_link_libraries(change_mode_node
-  ${catkin_LIBRARIES}
-)
-target_link_libraries(changemode_node
   ${catkin_LIBRARIES}
 )
 target_link_libraries(get_mode_node
@@ -209,17 +191,8 @@ target_link_libraries(takeoff_node
 )
 target_link_libraries(waypoint_node
   ${catkin_LIBRARIES}
-  ${OpenCV_LIBRARIES}
 )
-target_link_libraries(waypoints_node
-  ${catkin_LIBRARIES}
-  ${OpenCV_LIBRARIES}
-)
-target_link_libraries(camtrig_node
-  ${catkin_LIBRARIES}
-  ${OpenCV_LIBRARIES}
-)
-target_link_libraries(rtl_node
+target_link_libraries(camera_node
   ${catkin_LIBRARIES}
 )
 
@@ -245,9 +218,6 @@ install(TARGETS heartbeat_node
 install(TARGETS change_mode_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
-install(TARGETS changemode_node
-  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
-)
 install(TARGETS get_mode_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
@@ -266,13 +236,7 @@ install(TARGETS takeoff_node
 install(TARGETS waypoint_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
-install(TARGETS waypoints_node
-  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
-)
-install(TARGETS camtrig_node
-  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
-)
-install(TARGETS rtl_node
+install(TARGETS camera_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
 
@@ -314,4 +278,4 @@ install(TARGETS rtl_node
 #add_executable(arm_drone_node src/arm_drone.cpp)
 #add_dependencies(arm_drone node ${arm_drone_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 #target_link_libraries(arm_drone_node ${catkin_LIBRARIES})
-## as an example, code may need to be generated before librariesS
+## as an example, code may need to be generated before libraries
