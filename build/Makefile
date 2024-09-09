@@ -168,6 +168,45 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named simpletakeoff_node
+
+# Build rule for target.
+simpletakeoff_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 simpletakeoff_node
+.PHONY : simpletakeoff_node
+
+# fast build rule for target.
+simpletakeoff_node/fast:
+	$(MAKE) -f CMakeFiles/simpletakeoff_node.dir/build.make CMakeFiles/simpletakeoff_node.dir/build
+.PHONY : simpletakeoff_node/fast
+
+#=============================================================================
+# Target rules for targets named camtrig_node
+
+# Build rule for target.
+camtrig_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 camtrig_node
+.PHONY : camtrig_node
+
+# fast build rule for target.
+camtrig_node/fast:
+	$(MAKE) -f CMakeFiles/camtrig_node.dir/build.make CMakeFiles/camtrig_node.dir/build
+.PHONY : camtrig_node/fast
+
+#=============================================================================
+# Target rules for targets named waypoints_node
+
+# Build rule for target.
+waypoints_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 waypoints_node
+.PHONY : waypoints_node
+
+# fast build rule for target.
+waypoints_node/fast:
+	$(MAKE) -f CMakeFiles/waypoints_node.dir/build.make CMakeFiles/waypoints_node.dir/build
+.PHONY : waypoints_node/fast
+
+#=============================================================================
 # Target rules for targets named std_msgs_generate_messages_lisp
 
 # Build rule for target.
@@ -207,6 +246,32 @@ std_msgs_generate_messages_cpp/fast:
 .PHONY : std_msgs_generate_messages_cpp/fast
 
 #=============================================================================
+# Target rules for targets named geometry_msgs_generate_messages_py
+
+# Build rule for target.
+geometry_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 geometry_msgs_generate_messages_py
+.PHONY : geometry_msgs_generate_messages_py
+
+# fast build rule for target.
+geometry_msgs_generate_messages_py/fast:
+	$(MAKE) -f CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+.PHONY : geometry_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named rosdemo_node
+
+# Build rule for target.
+rosdemo_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 rosdemo_node
+.PHONY : rosdemo_node
+
+# fast build rule for target.
+rosdemo_node/fast:
+	$(MAKE) -f CMakeFiles/rosdemo_node.dir/build.make CMakeFiles/rosdemo_node.dir/build
+.PHONY : rosdemo_node/fast
+
+#=============================================================================
 # Target rules for targets named sensor_msgs_generate_messages_py
 
 # Build rule for target.
@@ -218,6 +283,19 @@ sensor_msgs_generate_messages_py: cmake_check_build_system
 sensor_msgs_generate_messages_py/fast:
 	$(MAKE) -f CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make CMakeFiles/sensor_msgs_generate_messages_py.dir/build
 .PHONY : sensor_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named changemode_node
+
+# Build rule for target.
+changemode_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 changemode_node
+.PHONY : changemode_node
+
+# fast build rule for target.
+changemode_node/fast:
+	$(MAKE) -f CMakeFiles/changemode_node.dir/build.make CMakeFiles/changemode_node.dir/build
+.PHONY : changemode_node/fast
 
 #=============================================================================
 # Target rules for targets named std_msgs_generate_messages_eus
@@ -244,6 +322,19 @@ mavros_msgs_generate_messages_py: cmake_check_build_system
 mavros_msgs_generate_messages_py/fast:
 	$(MAKE) -f CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make CMakeFiles/mavros_msgs_generate_messages_py.dir/build
 .PHONY : mavros_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named rtl_node
+
+# Build rule for target.
+rtl_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 rtl_node
+.PHONY : rtl_node
+
+# fast build rule for target.
+rtl_node/fast:
+	$(MAKE) -f CMakeFiles/rtl_node.dir/build.make CMakeFiles/rtl_node.dir/build
+.PHONY : rtl_node/fast
 
 #=============================================================================
 # Target rules for targets named geometry_msgs_generate_messages_lisp
@@ -909,32 +1000,6 @@ basic_node/fast:
 .PHONY : basic_node/fast
 
 #=============================================================================
-# Target rules for targets named geometry_msgs_generate_messages_py
-
-# Build rule for target.
-geometry_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 geometry_msgs_generate_messages_py
-.PHONY : geometry_msgs_generate_messages_py
-
-# fast build rule for target.
-geometry_msgs_generate_messages_py/fast:
-	$(MAKE) -f CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-.PHONY : geometry_msgs_generate_messages_py/fast
-
-#=============================================================================
-# Target rules for targets named camera_node
-
-# Build rule for target.
-camera_node: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 camera_node
-.PHONY : camera_node
-
-# fast build rule for target.
-camera_node/fast:
-	$(MAKE) -f CMakeFiles/camera_node.dir/build.make CMakeFiles/camera_node.dir/build
-.PHONY : camera_node/fast
-
-#=============================================================================
 # Target rules for targets named gmock_main
 
 # Build rule for target.
@@ -1013,32 +1078,32 @@ src/basic.cpp.s:
 	$(MAKE) -f CMakeFiles/basic_node.dir/build.make CMakeFiles/basic_node.dir/src/basic.cpp.s
 .PHONY : src/basic.cpp.s
 
-src/camera.o: src/camera.cpp.o
+src/camtrig.o: src/camtrig.cpp.o
 
-.PHONY : src/camera.o
+.PHONY : src/camtrig.o
 
 # target to build an object file
-src/camera.cpp.o:
-	$(MAKE) -f CMakeFiles/camera_node.dir/build.make CMakeFiles/camera_node.dir/src/camera.cpp.o
-.PHONY : src/camera.cpp.o
+src/camtrig.cpp.o:
+	$(MAKE) -f CMakeFiles/camtrig_node.dir/build.make CMakeFiles/camtrig_node.dir/src/camtrig.cpp.o
+.PHONY : src/camtrig.cpp.o
 
-src/camera.i: src/camera.cpp.i
+src/camtrig.i: src/camtrig.cpp.i
 
-.PHONY : src/camera.i
+.PHONY : src/camtrig.i
 
 # target to preprocess a source file
-src/camera.cpp.i:
-	$(MAKE) -f CMakeFiles/camera_node.dir/build.make CMakeFiles/camera_node.dir/src/camera.cpp.i
-.PHONY : src/camera.cpp.i
+src/camtrig.cpp.i:
+	$(MAKE) -f CMakeFiles/camtrig_node.dir/build.make CMakeFiles/camtrig_node.dir/src/camtrig.cpp.i
+.PHONY : src/camtrig.cpp.i
 
-src/camera.s: src/camera.cpp.s
+src/camtrig.s: src/camtrig.cpp.s
 
-.PHONY : src/camera.s
+.PHONY : src/camtrig.s
 
 # target to generate assembly for a file
-src/camera.cpp.s:
-	$(MAKE) -f CMakeFiles/camera_node.dir/build.make CMakeFiles/camera_node.dir/src/camera.cpp.s
-.PHONY : src/camera.cpp.s
+src/camtrig.cpp.s:
+	$(MAKE) -f CMakeFiles/camtrig_node.dir/build.make CMakeFiles/camtrig_node.dir/src/camtrig.cpp.s
+.PHONY : src/camtrig.cpp.s
 
 src/change_mode.o: src/change_mode.cpp.o
 
@@ -1066,6 +1131,33 @@ src/change_mode.s: src/change_mode.cpp.s
 src/change_mode.cpp.s:
 	$(MAKE) -f CMakeFiles/change_mode_node.dir/build.make CMakeFiles/change_mode_node.dir/src/change_mode.cpp.s
 .PHONY : src/change_mode.cpp.s
+
+src/changemode.o: src/changemode.cpp.o
+
+.PHONY : src/changemode.o
+
+# target to build an object file
+src/changemode.cpp.o:
+	$(MAKE) -f CMakeFiles/changemode_node.dir/build.make CMakeFiles/changemode_node.dir/src/changemode.cpp.o
+.PHONY : src/changemode.cpp.o
+
+src/changemode.i: src/changemode.cpp.i
+
+.PHONY : src/changemode.i
+
+# target to preprocess a source file
+src/changemode.cpp.i:
+	$(MAKE) -f CMakeFiles/changemode_node.dir/build.make CMakeFiles/changemode_node.dir/src/changemode.cpp.i
+.PHONY : src/changemode.cpp.i
+
+src/changemode.s: src/changemode.cpp.s
+
+.PHONY : src/changemode.s
+
+# target to generate assembly for a file
+src/changemode.cpp.s:
+	$(MAKE) -f CMakeFiles/changemode_node.dir/build.make CMakeFiles/changemode_node.dir/src/changemode.cpp.s
+.PHONY : src/changemode.cpp.s
 
 src/convertupload.o: src/convertupload.cpp.o
 
@@ -1148,6 +1240,87 @@ src/heartbeat.cpp.s:
 	$(MAKE) -f CMakeFiles/heartbeat_node.dir/build.make CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.s
 .PHONY : src/heartbeat.cpp.s
 
+src/rosdemo.o: src/rosdemo.cpp.o
+
+.PHONY : src/rosdemo.o
+
+# target to build an object file
+src/rosdemo.cpp.o:
+	$(MAKE) -f CMakeFiles/rosdemo_node.dir/build.make CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.o
+.PHONY : src/rosdemo.cpp.o
+
+src/rosdemo.i: src/rosdemo.cpp.i
+
+.PHONY : src/rosdemo.i
+
+# target to preprocess a source file
+src/rosdemo.cpp.i:
+	$(MAKE) -f CMakeFiles/rosdemo_node.dir/build.make CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.i
+.PHONY : src/rosdemo.cpp.i
+
+src/rosdemo.s: src/rosdemo.cpp.s
+
+.PHONY : src/rosdemo.s
+
+# target to generate assembly for a file
+src/rosdemo.cpp.s:
+	$(MAKE) -f CMakeFiles/rosdemo_node.dir/build.make CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.s
+.PHONY : src/rosdemo.cpp.s
+
+src/rtl.o: src/rtl.cpp.o
+
+.PHONY : src/rtl.o
+
+# target to build an object file
+src/rtl.cpp.o:
+	$(MAKE) -f CMakeFiles/rtl_node.dir/build.make CMakeFiles/rtl_node.dir/src/rtl.cpp.o
+.PHONY : src/rtl.cpp.o
+
+src/rtl.i: src/rtl.cpp.i
+
+.PHONY : src/rtl.i
+
+# target to preprocess a source file
+src/rtl.cpp.i:
+	$(MAKE) -f CMakeFiles/rtl_node.dir/build.make CMakeFiles/rtl_node.dir/src/rtl.cpp.i
+.PHONY : src/rtl.cpp.i
+
+src/rtl.s: src/rtl.cpp.s
+
+.PHONY : src/rtl.s
+
+# target to generate assembly for a file
+src/rtl.cpp.s:
+	$(MAKE) -f CMakeFiles/rtl_node.dir/build.make CMakeFiles/rtl_node.dir/src/rtl.cpp.s
+.PHONY : src/rtl.cpp.s
+
+src/simpletakeoff.o: src/simpletakeoff.cpp.o
+
+.PHONY : src/simpletakeoff.o
+
+# target to build an object file
+src/simpletakeoff.cpp.o:
+	$(MAKE) -f CMakeFiles/simpletakeoff_node.dir/build.make CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.o
+.PHONY : src/simpletakeoff.cpp.o
+
+src/simpletakeoff.i: src/simpletakeoff.cpp.i
+
+.PHONY : src/simpletakeoff.i
+
+# target to preprocess a source file
+src/simpletakeoff.cpp.i:
+	$(MAKE) -f CMakeFiles/simpletakeoff_node.dir/build.make CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.i
+.PHONY : src/simpletakeoff.cpp.i
+
+src/simpletakeoff.s: src/simpletakeoff.cpp.s
+
+.PHONY : src/simpletakeoff.s
+
+# target to generate assembly for a file
+src/simpletakeoff.cpp.s:
+	$(MAKE) -f CMakeFiles/simpletakeoff_node.dir/build.make CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.s
+.PHONY : src/simpletakeoff.cpp.s
+
 src/takeoff.o: src/takeoff.cpp.o
 
 .PHONY : src/takeoff.o
@@ -1229,6 +1402,33 @@ src/waypoint.cpp.s:
 	$(MAKE) -f CMakeFiles/waypoint_node.dir/build.make CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s
 .PHONY : src/waypoint.cpp.s
 
+src/waypoints.o: src/waypoints.cpp.o
+
+.PHONY : src/waypoints.o
+
+# target to build an object file
+src/waypoints.cpp.o:
+	$(MAKE) -f CMakeFiles/waypoints_node.dir/build.make CMakeFiles/waypoints_node.dir/src/waypoints.cpp.o
+.PHONY : src/waypoints.cpp.o
+
+src/waypoints.i: src/waypoints.cpp.i
+
+.PHONY : src/waypoints.i
+
+# target to preprocess a source file
+src/waypoints.cpp.i:
+	$(MAKE) -f CMakeFiles/waypoints_node.dir/build.make CMakeFiles/waypoints_node.dir/src/waypoints.cpp.i
+.PHONY : src/waypoints.cpp.i
+
+src/waypoints.s: src/waypoints.cpp.s
+
+.PHONY : src/waypoints.s
+
+# target to generate assembly for a file
+src/waypoints.cpp.s:
+	$(MAKE) -f CMakeFiles/waypoints_node.dir/build.make CMakeFiles/waypoints_node.dir/src/waypoints.cpp.s
+.PHONY : src/waypoints.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -1240,12 +1440,19 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... simpletakeoff_node"
+	@echo "... camtrig_node"
+	@echo "... waypoints_node"
 	@echo "... std_msgs_generate_messages_lisp"
 	@echo "... std_msgs_generate_messages_py"
 	@echo "... std_msgs_generate_messages_cpp"
+	@echo "... geometry_msgs_generate_messages_py"
+	@echo "... rosdemo_node"
 	@echo "... sensor_msgs_generate_messages_py"
+	@echo "... changemode_node"
 	@echo "... std_msgs_generate_messages_eus"
 	@echo "... mavros_msgs_generate_messages_py"
+	@echo "... rtl_node"
 	@echo "... geometry_msgs_generate_messages_lisp"
 	@echo "... geometry_msgs_generate_messages_eus"
 	@echo "... std_msgs_generate_messages_nodejs"
@@ -1299,8 +1506,6 @@ help:
 	@echo "... geographic_msgs_generate_messages_cpp"
 	@echo "... rosgraph_msgs_generate_messages_nodejs"
 	@echo "... basic_node"
-	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... camera_node"
 	@echo "... gmock_main"
 	@echo "... gmock"
 	@echo "... gtest_main"
@@ -1308,12 +1513,15 @@ help:
 	@echo "... src/basic.o"
 	@echo "... src/basic.i"
 	@echo "... src/basic.s"
-	@echo "... src/camera.o"
-	@echo "... src/camera.i"
-	@echo "... src/camera.s"
+	@echo "... src/camtrig.o"
+	@echo "... src/camtrig.i"
+	@echo "... src/camtrig.s"
 	@echo "... src/change_mode.o"
 	@echo "... src/change_mode.i"
 	@echo "... src/change_mode.s"
+	@echo "... src/changemode.o"
+	@echo "... src/changemode.i"
+	@echo "... src/changemode.s"
 	@echo "... src/convertupload.o"
 	@echo "... src/convertupload.i"
 	@echo "... src/convertupload.s"
@@ -1323,6 +1531,15 @@ help:
 	@echo "... src/heartbeat.o"
 	@echo "... src/heartbeat.i"
 	@echo "... src/heartbeat.s"
+	@echo "... src/rosdemo.o"
+	@echo "... src/rosdemo.i"
+	@echo "... src/rosdemo.s"
+	@echo "... src/rtl.o"
+	@echo "... src/rtl.i"
+	@echo "... src/rtl.s"
+	@echo "... src/simpletakeoff.o"
+	@echo "... src/simpletakeoff.i"
+	@echo "... src/simpletakeoff.s"
 	@echo "... src/takeoff.o"
 	@echo "... src/takeoff.i"
 	@echo "... src/takeoff.s"
@@ -1332,6 +1549,9 @@ help:
 	@echo "... src/waypoint.o"
 	@echo "... src/waypoint.i"
 	@echo "... src/waypoint.s"
+	@echo "... src/waypoints.o"
+	@echo "... src/waypoints.i"
+	@echo "... src/waypoints.s"
 .PHONY : help
 
 

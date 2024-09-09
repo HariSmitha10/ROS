@@ -1,48 +1,73 @@
 [
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/simpletakeoff.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/simpletakeoff.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -isystem /usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/camtrig_node.dir/src/camtrig.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/camtrig.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/camtrig.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -isystem /usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/waypoints_node.dir/src/waypoints.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/waypoints.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/waypoints.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/rosdemo.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/rosdemo.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/changemode_node.dir/src/changemode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/changemode.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/changemode.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/rtl_node.dir/src/rtl.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/rtl.cpp",
+  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/rtl.cpp"
+},
+{
+  "directory": "/home/hari/ROS/build",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -isystem /usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/upload_node.dir/src/upload.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/upload.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/upload_node.dir/src/upload.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/upload.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/upload.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/change_mode_node.dir/src/change_mode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/change_mode.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/change_mode_node.dir/src/change_mode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/change_mode.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/change_mode.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/get_mode.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/get_mode.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/get_mode.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/takeoff_node.dir/src/takeoff.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/takeoff.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/takeoff_node.dir/src/takeoff.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/takeoff.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/takeoff.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/convertupload_node.dir/src/convertupload.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/convertupload.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/convertupload_node.dir/src/convertupload.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/convertupload.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/convertupload.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/heartbeat.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/heartbeat.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/heartbeat.cpp"
 },
 {
   "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/basic_node.dir/src/basic.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/basic.cpp",
+  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/home/hari/ROS/edhitha_ws/src/kira/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -std=gnu++17 -o CMakeFiles/basic_node.dir/src/basic.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/basic.cpp",
   "file": "/home/hari/ROS/edhitha_ws/src/kira/src/basic.cpp"
-},
-{
-  "directory": "/home/hari/ROS/build",
-  "command": "/usr/lib/ccache/c++  -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\\\"kira\\\" -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/usr/include/opencv4  -g   -o CMakeFiles/camera_node.dir/src/camera.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/camera.cpp",
-  "file": "/home/hari/ROS/edhitha_ws/src/kira/src/camera.cpp"
 },
 {
   "directory": "/home/hari/ROS/build/gtest/googlemock",
