@@ -162,6 +162,7 @@ add_executable(camtrig_node src/camtrig.cpp)
 add_executable(rtl_node src/rtl.cpp)
 add_executable(simpletakeoff_node src/simpletakeoff.cpp)
 add_executable(rosdemo_node src/rosdemo.cpp)
+add_executable(rosdemo2_node src/rosdemo2.cpp)
 
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
@@ -185,6 +186,7 @@ add_dependencies(camtrig_node ${camtrig_EXPORTED_TARGETS} ${catkin_EXPORTED_TARG
 add_dependencies(rtl_node ${rtl_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(simpletakeoff_node ${simpletakeoff_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(rosdemo_node ${rosdemo_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(rosdemo2_node ${rosdemo2_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
 ## Specify libraries to link a library or executable target against
 target_link_libraries(heartbeat_node
@@ -230,6 +232,9 @@ target_link_libraries(simpletakeoff_node
   ${catkin_LIBRARIES}
 )
 target_link_libraries(rosdemo_node
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(rosdemo2_node
   ${catkin_LIBRARIES}
 )
 
@@ -289,6 +294,9 @@ install(TARGETS simpletakeoff_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
 install(TARGETS rosdemo_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(TARGETS rosdemo2_node
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
 

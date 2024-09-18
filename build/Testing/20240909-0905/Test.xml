@@ -21,14 +21,14 @@
 	TotalVirtualMemory="2047"
 	TotalPhysicalMemory="3826"
 	LogicalProcessorsPerPhysical="2"
-	ProcessorClockFrequency="2300"
+	ProcessorClockFrequency="806.615"
 	>
 	<Testing>
-		<StartDateTime>Sep 09 14:44 IST</StartDateTime>
-		<StartTestTime>1725873258</StartTestTime>
+		<StartDateTime>Sep 09 15:14 IST</StartDateTime>
+		<StartTestTime>1725875046</StartTestTime>
 		<TestList/>
-		<EndDateTime>Sep 09 14:44 IST</EndDateTime>
-		<EndTestTime>1725873258</EndTestTime>
+		<EndDateTime>Sep 09 15:14 IST</EndDateTime>
+		<EndTestTime>1725875046</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>
