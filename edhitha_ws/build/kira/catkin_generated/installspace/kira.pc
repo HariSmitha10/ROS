@@ -1,4 +1,4 @@
-prefix=/home/hari/edhitha_ws/install
+prefix=/home/hari/ROS/edhitha_ws/install
 
 Name: kira
 Description: Description of kira

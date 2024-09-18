@@ -44,10 +44,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/hari/edhitha_ws/src
+CMAKE_SOURCE_DIR = /home/hari/ROS/edhitha_ws/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/hari/edhitha_ws/build
+CMAKE_BINARY_DIR = /home/hari/ROS/edhitha_ws/build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -137,7 +137,9 @@ gtest/googletest/clean: gtest/googletest/CMakeFiles/gtest.dir/clean
 
 # Recursive "all" directory target.
 kira/all: kira/CMakeFiles/takeoff_node.dir/all
+kira/all: kira/CMakeFiles/rosdemo2_node.dir/all
 kira/all: kira/CMakeFiles/changemode_node.dir/all
+kira/all: kira/CMakeFiles/simpletakeoff_node.dir/all
 kira/all: kira/CMakeFiles/get_mode_node.dir/all
 kira/all: kira/CMakeFiles/change_mode_node.dir/all
 kira/all: kira/CMakeFiles/waypoint_node.dir/all
@@ -148,6 +150,7 @@ kira/all: kira/CMakeFiles/heartbeat_node.dir/all
 kira/all: kira/CMakeFiles/basic_node.dir/all
 kira/all: kira/CMakeFiles/waypoints_node.dir/all
 kira/all: kira/CMakeFiles/camtrig_node.dir/all
+kira/all: kira/CMakeFiles/rosdemo_node.dir/all
 
 .PHONY : kira/all
 
@@ -164,17 +167,18 @@ kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/std_msgs_generate_messages_py.dir/clean
 kira/clean: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/clean
+kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/clean
 kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/clean
+kira/clean: kira/CMakeFiles/rosdemo2_node.dir/clean
 kira/clean: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/clean
 kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
-kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
 kira/clean: kira/CMakeFiles/changemode_node.dir/clean
+kira/clean: kira/CMakeFiles/simpletakeoff_node.dir/clean
 kira/clean: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/clean
 kira/clean: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/clean
 kira/clean: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/clean
-kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/clean
 kira/clean: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/clean
@@ -214,6 +218,8 @@ kira/clean: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/clean
 kira/clean: kira/CMakeFiles/basic_node.dir/clean
 kira/clean: kira/CMakeFiles/waypoints_node.dir/clean
 kira/clean: kira/CMakeFiles/camtrig_node.dir/clean
+kira/clean: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
+kira/clean: kira/CMakeFiles/rosdemo_node.dir/clean
 
 .PHONY : kira/clean
 
@@ -224,14 +230,14 @@ kira/clean: kira/CMakeFiles/camtrig_node.dir/clean
 CMakeFiles/doxygen.dir/all:
 	$(MAKE) -f CMakeFiles/doxygen.dir/build.make CMakeFiles/doxygen.dir/depend
 	$(MAKE) -f CMakeFiles/doxygen.dir/build.make CMakeFiles/doxygen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target doxygen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target doxygen"
 .PHONY : CMakeFiles/doxygen.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/doxygen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/doxygen.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : CMakeFiles/doxygen.dir/rule
 
 # Convenience name for target.
@@ -251,14 +257,14 @@ CMakeFiles/doxygen.dir/clean:
 CMakeFiles/run_tests.dir/all:
 	$(MAKE) -f CMakeFiles/run_tests.dir/build.make CMakeFiles/run_tests.dir/depend
 	$(MAKE) -f CMakeFiles/run_tests.dir/build.make CMakeFiles/run_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target run_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target run_tests"
 .PHONY : CMakeFiles/run_tests.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/run_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/run_tests.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : CMakeFiles/run_tests.dir/rule
 
 # Convenience name for target.
@@ -278,14 +284,14 @@ CMakeFiles/run_tests.dir/clean:
 CMakeFiles/clean_test_results.dir/all:
 	$(MAKE) -f CMakeFiles/clean_test_results.dir/build.make CMakeFiles/clean_test_results.dir/depend
 	$(MAKE) -f CMakeFiles/clean_test_results.dir/build.make CMakeFiles/clean_test_results.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target clean_test_results"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target clean_test_results"
 .PHONY : CMakeFiles/clean_test_results.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/clean_test_results.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/clean_test_results.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : CMakeFiles/clean_test_results.dir/rule
 
 # Convenience name for target.
@@ -305,14 +311,14 @@ CMakeFiles/clean_test_results.dir/clean:
 CMakeFiles/tests.dir/all:
 	$(MAKE) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/depend
 	$(MAKE) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target tests"
 .PHONY : CMakeFiles/tests.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/tests.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : CMakeFiles/tests.dir/rule
 
 # Convenience name for target.
@@ -332,14 +338,14 @@ CMakeFiles/tests.dir/clean:
 CMakeFiles/download_extra_data.dir/all:
 	$(MAKE) -f CMakeFiles/download_extra_data.dir/build.make CMakeFiles/download_extra_data.dir/depend
 	$(MAKE) -f CMakeFiles/download_extra_data.dir/build.make CMakeFiles/download_extra_data.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target download_extra_data"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target download_extra_data"
 .PHONY : CMakeFiles/download_extra_data.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/download_extra_data.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/download_extra_data.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : CMakeFiles/download_extra_data.dir/rule
 
 # Convenience name for target.
@@ -360,14 +366,14 @@ gtest/googlemock/CMakeFiles/gmock_main.dir/all: gtest/googlemock/CMakeFiles/gmoc
 gtest/googlemock/CMakeFiles/gmock_main.dir/all: gtest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) -f gtest/googlemock/CMakeFiles/gmock_main.dir/build.make gtest/googlemock/CMakeFiles/gmock_main.dir/depend
 	$(MAKE) -f gtest/googlemock/CMakeFiles/gmock_main.dir/build.make gtest/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=15,16 "Built target gmock_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=15,16 "Built target gmock_main"
 .PHONY : gtest/googlemock/CMakeFiles/gmock_main.dir/all
 
 # Build rule for subdir invocation for target.
 gtest/googlemock/CMakeFiles/gmock_main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 6
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 6
 	$(MAKE) -f CMakeFiles/Makefile2 gtest/googlemock/CMakeFiles/gmock_main.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : gtest/googlemock/CMakeFiles/gmock_main.dir/rule
 
 # Convenience name for target.
@@ -387,14 +393,14 @@ gtest/googlemock/CMakeFiles/gmock_main.dir/clean:
 gtest/googlemock/CMakeFiles/gmock.dir/all: gtest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) -f gtest/googlemock/CMakeFiles/gmock.dir/build.make gtest/googlemock/CMakeFiles/gmock.dir/depend
 	$(MAKE) -f gtest/googlemock/CMakeFiles/gmock.dir/build.make gtest/googlemock/CMakeFiles/gmock.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=13,14 "Built target gmock"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=13,14 "Built target gmock"
 .PHONY : gtest/googlemock/CMakeFiles/gmock.dir/all
 
 # Build rule for subdir invocation for target.
 gtest/googlemock/CMakeFiles/gmock.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 4
 	$(MAKE) -f CMakeFiles/Makefile2 gtest/googlemock/CMakeFiles/gmock.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : gtest/googlemock/CMakeFiles/gmock.dir/rule
 
 # Convenience name for target.
@@ -414,14 +420,14 @@ gtest/googlemock/CMakeFiles/gmock.dir/clean:
 gtest/googletest/CMakeFiles/gtest_main.dir/all: gtest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) -f gtest/googletest/CMakeFiles/gtest_main.dir/build.make gtest/googletest/CMakeFiles/gtest_main.dir/depend
 	$(MAKE) -f gtest/googletest/CMakeFiles/gtest_main.dir/build.make gtest/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=19,20 "Built target gtest_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=19,20 "Built target gtest_main"
 .PHONY : gtest/googletest/CMakeFiles/gtest_main.dir/all
 
 # Build rule for subdir invocation for target.
 gtest/googletest/CMakeFiles/gtest_main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 4
 	$(MAKE) -f CMakeFiles/Makefile2 gtest/googletest/CMakeFiles/gtest_main.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : gtest/googletest/CMakeFiles/gtest_main.dir/rule
 
 # Convenience name for target.
@@ -441,14 +447,14 @@ gtest/googletest/CMakeFiles/gtest_main.dir/clean:
 gtest/googletest/CMakeFiles/gtest.dir/all:
 	$(MAKE) -f gtest/googletest/CMakeFiles/gtest.dir/build.make gtest/googletest/CMakeFiles/gtest.dir/depend
 	$(MAKE) -f gtest/googletest/CMakeFiles/gtest.dir/build.make gtest/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=17,18 "Built target gtest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=17,18 "Built target gtest"
 .PHONY : gtest/googletest/CMakeFiles/gtest.dir/all
 
 # Build rule for subdir invocation for target.
 gtest/googletest/CMakeFiles/gtest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 gtest/googletest/CMakeFiles/gtest.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : gtest/googletest/CMakeFiles/gtest.dir/rule
 
 # Convenience name for target.
@@ -468,14 +474,14 @@ gtest/googletest/CMakeFiles/gtest.dir/clean:
 kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/roscpp_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -498,16 +504,15 @@ kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messa
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -537,16 +542,17 @@ kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/takeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=25,26 "Built target takeoff_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=31,32 "Built target takeoff_node"
 .PHONY : kira/CMakeFiles/takeoff_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/takeoff_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/takeoff_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/takeoff_node.dir/rule
 
 # Convenience name for target.
@@ -566,14 +572,14 @@ kira/CMakeFiles/takeoff_node.dir/clean:
 kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -593,14 +599,14 @@ kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/clean:
 kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -620,14 +626,14 @@ kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/clean:
 kira/CMakeFiles/std_msgs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_py"
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -647,14 +653,14 @@ kira/CMakeFiles/std_msgs_generate_messages_py.dir/clean:
 kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -674,14 +680,14 @@ kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/clean:
 kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -695,20 +701,47 @@ kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/clean:
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/clean
 
 #=============================================================================
+# Target rules for target kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir
+
+# All Build rule for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all:
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/depend
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_nodejs"
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_nodejs: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_nodejs
+
+# clean rule for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean
+
+#=============================================================================
 # Target rules for target kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir
 
 # All Build rule for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -728,14 +761,14 @@ kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -749,20 +782,91 @@ kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/clean:
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/clean
 
 #=============================================================================
+# Target rules for target kira/CMakeFiles/rosdemo2_node.dir
+
+# All Build rule for target.
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo2_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+	$(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/depend
+	$(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=23,24 "Built target rosdemo2_node"
+.PHONY : kira/CMakeFiles/rosdemo2_node.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/rosdemo2_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosdemo2_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/rosdemo2_node.dir/rule
+
+# Convenience name for target.
+rosdemo2_node: kira/CMakeFiles/rosdemo2_node.dir/rule
+
+.PHONY : rosdemo2_node
+
+# clean rule for target.
+kira/CMakeFiles/rosdemo2_node.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/clean
+.PHONY : kira/CMakeFiles/rosdemo2_node.dir/clean
+
+#=============================================================================
 # Target rules for target kira/CMakeFiles/geographic_msgs_generate_messages_py.dir
 
 # All Build rule for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_py"
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -782,14 +886,14 @@ kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/clean:
 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_py"
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -803,33 +907,6 @@ kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean:
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/clean
 
 #=============================================================================
-# Target rules for target kira/CMakeFiles/sensor_msgs_generate_messages_py.dir
-
-# All Build rule for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all:
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/depend
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_py"
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
-
-# Build rule for subdir invocation for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_py: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_py
-
-# clean rule for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean:
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
-
-#=============================================================================
 # Target rules for target kira/CMakeFiles/changemode_node.dir
 
 # All Build rule for target.
@@ -839,16 +916,15 @@ kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_me
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -878,16 +954,17 @@ kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/std_srvs_generate_messa
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/changemode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=7,8 "Built target changemode_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=7,8 "Built target changemode_node"
 .PHONY : kira/CMakeFiles/changemode_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/changemode_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/changemode_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/changemode_node.dir/rule
 
 # Convenience name for target.
@@ -901,20 +978,91 @@ kira/CMakeFiles/changemode_node.dir/clean:
 .PHONY : kira/CMakeFiles/changemode_node.dir/clean
 
 #=============================================================================
+# Target rules for target kira/CMakeFiles/simpletakeoff_node.dir
+
+# All Build rule for target.
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/simpletakeoff_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+	$(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/depend
+	$(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=29,30 "Built target simpletakeoff_node"
+.PHONY : kira/CMakeFiles/simpletakeoff_node.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/simpletakeoff_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/simpletakeoff_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/simpletakeoff_node.dir/rule
+
+# Convenience name for target.
+simpletakeoff_node: kira/CMakeFiles/simpletakeoff_node.dir/rule
+
+.PHONY : simpletakeoff_node
+
+# clean rule for target.
+kira/CMakeFiles/simpletakeoff_node.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/clean
+.PHONY : kira/CMakeFiles/simpletakeoff_node.dir/clean
+
+#=============================================================================
 # Target rules for target kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir
 
 # All Build rule for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -934,14 +1082,14 @@ kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/clean:
 kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -961,14 +1109,14 @@ kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -988,14 +1136,14 @@ kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/clean:
 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1009,47 +1157,20 @@ kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/clean:
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/clean
 
 #=============================================================================
-# Target rules for target kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir
-
-# All Build rule for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all:
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/depend
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_nodejs"
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
-
-# Build rule for subdir invocation for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_nodejs: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_nodejs
-
-# clean rule for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean:
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/clean
-
-#=============================================================================
 # Target rules for target kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir
 
 # All Build rule for target.
 kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -1069,14 +1190,14 @@ kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/clean:
 kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -1096,14 +1217,14 @@ kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -1123,14 +1244,14 @@ kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/clean:
 kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_py"
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -1153,16 +1274,15 @@ kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_mess
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -1192,16 +1312,17 @@ kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_message
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/get_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=11,12 "Built target get_mode_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=11,12 "Built target get_mode_node"
 .PHONY : kira/CMakeFiles/get_mode_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/get_mode_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/get_mode_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/get_mode_node.dir/rule
 
 # Convenience name for target.
@@ -1221,14 +1342,14 @@ kira/CMakeFiles/get_mode_node.dir/clean:
 kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target mavros_msgs_generate_messages_py"
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -1248,14 +1369,14 @@ kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/clean:
 kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -1275,14 +1396,14 @@ kira/CMakeFiles/std_msgs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -1305,16 +1426,15 @@ kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_m
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -1344,16 +1464,17 @@ kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/std_srvs_generate_mess
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/change_mode_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=5,6 "Built target change_mode_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=5,6 "Built target change_mode_node"
 .PHONY : kira/CMakeFiles/change_mode_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/change_mode_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/change_mode_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/change_mode_node.dir/rule
 
 # Convenience name for target.
@@ -1373,14 +1494,14 @@ kira/CMakeFiles/change_mode_node.dir/clean:
 kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -1400,14 +1521,14 @@ kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/clean:
 kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1427,14 +1548,14 @@ kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/clean:
 kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1454,14 +1575,14 @@ kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/clean:
 kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -1481,14 +1602,14 @@ kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/clean:
 kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -1511,16 +1632,15 @@ kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_mess
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -1550,16 +1670,17 @@ kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/std_srvs_generate_message
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoint_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=29,30 "Built target waypoint_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=35,36 "Built target waypoint_node"
 .PHONY : kira/CMakeFiles/waypoint_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/waypoint_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoint_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/waypoint_node.dir/rule
 
 # Convenience name for target.
@@ -1579,14 +1700,14 @@ kira/CMakeFiles/waypoint_node.dir/clean:
 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -1609,16 +1730,15 @@ kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -1648,16 +1768,17 @@ kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nod
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rtl_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=23,24 "Built target rtl_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=27,28 "Built target rtl_node"
 .PHONY : kira/CMakeFiles/rtl_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/rtl_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rtl_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/rtl_node.dir/rule
 
 # Convenience name for target.
@@ -1677,14 +1798,14 @@ kira/CMakeFiles/rtl_node.dir/clean:
 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geometry_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1704,14 +1825,14 @@ kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/clean:
 kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -1731,14 +1852,14 @@ kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/clean:
 kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target uuid_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -1758,14 +1879,14 @@ kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/roscpp_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_eus.dir/build.make kira/CMakeFiles/roscpp_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_eus.dir/build.make kira/CMakeFiles/roscpp_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_eus"
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/roscpp_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -1785,14 +1906,14 @@ kira/CMakeFiles/roscpp_generate_messages_eus.dir/clean:
 kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/roscpp_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1812,14 +1933,14 @@ kira/CMakeFiles/roscpp_generate_messages_lisp.dir/clean:
 kira/CMakeFiles/roscpp_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_py.dir/build.make kira/CMakeFiles/roscpp_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_py.dir/build.make kira/CMakeFiles/roscpp_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_py"
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/roscpp_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -1839,14 +1960,14 @@ kira/CMakeFiles/roscpp_generate_messages_py.dir/clean:
 kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1866,14 +1987,14 @@ kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/clean:
 kira/CMakeFiles/std_srvs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_py.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_py.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_py"
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_srvs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -1893,14 +2014,14 @@ kira/CMakeFiles/std_srvs_generate_messages_py.dir/clean:
 kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -1920,14 +2041,14 @@ kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_lisp"
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -1950,16 +2071,15 @@ kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -1989,16 +2109,17 @@ kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/std_srvs_generate_me
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/convertupload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=9,10 "Built target convertupload_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=9,10 "Built target convertupload_node"
 .PHONY : kira/CMakeFiles/convertupload_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/convertupload_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/convertupload_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/convertupload_node.dir/rule
 
 # Convenience name for target.
@@ -2018,14 +2139,14 @@ kira/CMakeFiles/convertupload_node.dir/clean:
 kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all:
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/depend
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_py"
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -2048,16 +2169,15 @@ kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messag
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -2087,16 +2207,17 @@ kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/upload_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=27,28 "Built target upload_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=33,34 "Built target upload_node"
 .PHONY : kira/CMakeFiles/upload_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/upload_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/upload_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/upload_node.dir/rule
 
 # Convenience name for target.
@@ -2116,14 +2237,14 @@ kira/CMakeFiles/upload_node.dir/clean:
 kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_eus.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_eus"
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_srvs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -2143,14 +2264,14 @@ kira/CMakeFiles/std_srvs_generate_messages_eus.dir/clean:
 kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target std_srvs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -2170,14 +2291,14 @@ kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/clean:
 kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target roscpp_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -2200,16 +2321,15 @@ kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_mes
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -2239,16 +2359,17 @@ kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/std_srvs_generate_messag
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/heartbeat_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=21,22 "Built target heartbeat_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=21,22 "Built target heartbeat_node"
 .PHONY : kira/CMakeFiles/heartbeat_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/heartbeat_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/heartbeat_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/heartbeat_node.dir/rule
 
 # Convenience name for target.
@@ -2268,14 +2389,14 @@ kira/CMakeFiles/heartbeat_node.dir/clean:
 kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all:
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target geographic_msgs_generate_messages_cpp"
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -2295,14 +2416,14 @@ kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/clean:
 kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all:
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target rosgraph_msgs_generate_messages_nodejs"
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -2325,16 +2446,15 @@ kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_message
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -2364,16 +2484,17 @@ kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_n
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/basic_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=1,2 "Built target basic_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=1,2 "Built target basic_node"
 .PHONY : kira/CMakeFiles/basic_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/basic_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/basic_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/basic_node.dir/rule
 
 # Convenience name for target.
@@ -2396,16 +2517,15 @@ kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_mes
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -2435,16 +2555,17 @@ kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/std_srvs_generate_messag
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/waypoints_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=31,32 "Built target waypoints_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=37,38 "Built target waypoints_node"
 .PHONY : kira/CMakeFiles/waypoints_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/waypoints_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoints_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/waypoints_node.dir/rule
 
 # Convenience name for target.
@@ -2467,16 +2588,15 @@ kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messa
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
-kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
-kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
@@ -2506,16 +2626,17 @@ kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
 kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/camtrig_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
 	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/depend
 	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=3,4 "Built target camtrig_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=3,4 "Built target camtrig_node"
 .PHONY : kira/CMakeFiles/camtrig_node.dir/all
 
 # Build rule for subdir invocation for target.
 kira/CMakeFiles/camtrig_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
 	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camtrig_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : kira/CMakeFiles/camtrig_node.dir/rule
 
 # Convenience name for target.
@@ -2527,6 +2648,104 @@ camtrig_node: kira/CMakeFiles/camtrig_node.dir/rule
 kira/CMakeFiles/camtrig_node.dir/clean:
 	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/clean
 .PHONY : kira/CMakeFiles/camtrig_node.dir/clean
+
+#=============================================================================
+# Target rules for target kira/CMakeFiles/sensor_msgs_generate_messages_py.dir
+
+# All Build rule for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all:
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/depend
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num= "Built target sensor_msgs_generate_messages_py"
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_py: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_py
+
+# clean rule for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/clean
+
+#=============================================================================
+# Target rules for target kira/CMakeFiles/rosdemo_node.dir
+
+# All Build rule for target.
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_eus.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/all
+kira/CMakeFiles/rosdemo_node.dir/all: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/all
+	$(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/depend
+	$(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=25,26 "Built target rosdemo_node"
+.PHONY : kira/CMakeFiles/rosdemo_node.dir/all
+
+# Build rule for subdir invocation for target.
+kira/CMakeFiles/rosdemo_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosdemo_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
+.PHONY : kira/CMakeFiles/rosdemo_node.dir/rule
+
+# Convenience name for target.
+rosdemo_node: kira/CMakeFiles/rosdemo_node.dir/rule
+
+.PHONY : rosdemo_node
+
+# clean rule for target.
+kira/CMakeFiles/rosdemo_node.dir/clean:
+	$(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/clean
+.PHONY : kira/CMakeFiles/rosdemo_node.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

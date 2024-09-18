@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/get_mode_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/get_mode_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/get_mode_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/get_mode_node.pdb"
   "CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o"
 )
 

@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/hari/edhitha_ws/src
+CMAKE_SOURCE_DIR = /home/hari/ROS/edhitha_ws/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/hari/edhitha_ws/build
+CMAKE_BINARY_DIR = /home/hari/ROS/edhitha_ws/build
 
 # Utility rule file for mavros_msgs_generate_messages_lisp.
 
@@ -63,10 +63,10 @@ kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build: mavros_msgs_genera
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
 
 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/clean:
-	cd /home/hari/edhitha_ws/build/kira && $(CMAKE_COMMAND) -P CMakeFiles/mavros_msgs_generate_messages_lisp.dir/cmake_clean.cmake
+	cd /home/hari/ROS/edhitha_ws/build/kira && $(CMAKE_COMMAND) -P CMakeFiles/mavros_msgs_generate_messages_lisp.dir/cmake_clean.cmake
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/clean
 
 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/depend:
-	cd /home/hari/edhitha_ws/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/hari/edhitha_ws/src /home/hari/edhitha_ws/src/kira /home/hari/edhitha_ws/build /home/hari/edhitha_ws/build/kira /home/hari/edhitha_ws/build/kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/hari/ROS/edhitha_ws/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/hari/ROS/edhitha_ws/src /home/hari/ROS/edhitha_ws/src/kira /home/hari/ROS/edhitha_ws/build /home/hari/ROS/edhitha_ws/build/kira /home/hari/ROS/edhitha_ws/build/kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/depend
 

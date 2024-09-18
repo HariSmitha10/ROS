@@ -48,10 +48,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/hari/edhitha_ws/src
+CMAKE_SOURCE_DIR = /home/hari/ROS/edhitha_ws/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/hari/edhitha_ws/build
+CMAKE_BINARY_DIR = /home/hari/ROS/edhitha_ws/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -137,9 +137,9 @@ test/fast: test
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles /home/hari/edhitha_ws/build/CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles /home/hari/ROS/edhitha_ws/build/CMakeFiles/progress.marks
 	$(MAKE) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -376,6 +376,19 @@ std_srvs_generate_messages_cpp/fast:
 .PHONY : std_srvs_generate_messages_cpp/fast
 
 #=============================================================================
+# Target rules for targets named sensor_msgs_generate_messages_nodejs
+
+# Build rule for target.
+sensor_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_nodejs
+.PHONY : sensor_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+sensor_msgs_generate_messages_nodejs/fast:
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
+.PHONY : sensor_msgs_generate_messages_nodejs/fast
+
+#=============================================================================
 # Target rules for targets named sensor_msgs_generate_messages_eus
 
 # Build rule for target.
@@ -400,6 +413,19 @@ sensor_msgs_generate_messages_lisp: cmake_check_build_system
 sensor_msgs_generate_messages_lisp/fast:
 	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build
 .PHONY : sensor_msgs_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named rosdemo2_node
+
+# Build rule for target.
+rosdemo2_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 rosdemo2_node
+.PHONY : rosdemo2_node
+
+# fast build rule for target.
+rosdemo2_node/fast:
+	$(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/build
+.PHONY : rosdemo2_node/fast
 
 #=============================================================================
 # Target rules for targets named geographic_msgs_generate_messages_py
@@ -428,19 +454,6 @@ geometry_msgs_generate_messages_py/fast:
 .PHONY : geometry_msgs_generate_messages_py/fast
 
 #=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_py
-
-# Build rule for target.
-sensor_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_py
-.PHONY : sensor_msgs_generate_messages_py
-
-# fast build rule for target.
-sensor_msgs_generate_messages_py/fast:
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
-.PHONY : sensor_msgs_generate_messages_py/fast
-
-#=============================================================================
 # Target rules for targets named changemode_node
 
 # Build rule for target.
@@ -452,6 +465,19 @@ changemode_node: cmake_check_build_system
 changemode_node/fast:
 	$(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/build
 .PHONY : changemode_node/fast
+
+#=============================================================================
+# Target rules for targets named simpletakeoff_node
+
+# Build rule for target.
+simpletakeoff_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 simpletakeoff_node
+.PHONY : simpletakeoff_node
+
+# fast build rule for target.
+simpletakeoff_node/fast:
+	$(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/build
+.PHONY : simpletakeoff_node/fast
 
 #=============================================================================
 # Target rules for targets named mavros_msgs_generate_messages_cpp
@@ -504,19 +530,6 @@ mavros_msgs_generate_messages_lisp: cmake_check_build_system
 mavros_msgs_generate_messages_lisp/fast:
 	$(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
 .PHONY : mavros_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_nodejs
-
-# Build rule for target.
-sensor_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_nodejs
-.PHONY : sensor_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-sensor_msgs_generate_messages_nodejs/fast:
-	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
-.PHONY : sensor_msgs_generate_messages_nodejs/fast
 
 #=============================================================================
 # Target rules for targets named std_msgs_generate_messages_nodejs
@@ -1025,6 +1038,32 @@ camtrig_node/fast:
 	$(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
 .PHONY : camtrig_node/fast
 
+#=============================================================================
+# Target rules for targets named sensor_msgs_generate_messages_py
+
+# Build rule for target.
+sensor_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_py
+.PHONY : sensor_msgs_generate_messages_py
+
+# fast build rule for target.
+sensor_msgs_generate_messages_py/fast:
+	$(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
+.PHONY : sensor_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named rosdemo_node
+
+# Build rule for target.
+rosdemo_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 rosdemo_node
+.PHONY : rosdemo_node
+
+# fast build rule for target.
+rosdemo_node/fast:
+	$(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/build
+.PHONY : rosdemo_node/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -1054,17 +1093,18 @@ help:
 	@echo "... std_msgs_generate_messages_py"
 	@echo "... std_msgs_generate_messages_cpp"
 	@echo "... std_srvs_generate_messages_cpp"
+	@echo "... sensor_msgs_generate_messages_nodejs"
 	@echo "... sensor_msgs_generate_messages_eus"
 	@echo "... sensor_msgs_generate_messages_lisp"
+	@echo "... rosdemo2_node"
 	@echo "... geographic_msgs_generate_messages_py"
 	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... sensor_msgs_generate_messages_py"
 	@echo "... changemode_node"
+	@echo "... simpletakeoff_node"
 	@echo "... mavros_msgs_generate_messages_cpp"
 	@echo "... mavros_msgs_generate_messages_eus"
 	@echo "... uuid_msgs_generate_messages_nodejs"
 	@echo "... mavros_msgs_generate_messages_lisp"
-	@echo "... sensor_msgs_generate_messages_nodejs"
 	@echo "... std_msgs_generate_messages_nodejs"
 	@echo "... geometry_msgs_generate_messages_eus"
 	@echo "... mavros_msgs_generate_messages_nodejs"
@@ -1104,6 +1144,8 @@ help:
 	@echo "... basic_node"
 	@echo "... waypoints_node"
 	@echo "... camtrig_node"
+	@echo "... sensor_msgs_generate_messages_py"
+	@echo "... rosdemo_node"
 .PHONY : help
 
 

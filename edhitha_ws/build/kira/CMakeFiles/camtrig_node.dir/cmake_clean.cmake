@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/camtrig_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/camtrig_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/camtrig_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/camtrig_node.pdb"
   "CMakeFiles/camtrig_node.dir/src/camtrig.cpp.o"
 )
 

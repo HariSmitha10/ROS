@@ -67,14 +67,14 @@ set(kira_CONFIG_INCLUDED TRUE)
 
 # set variables for source/devel/install prefixes
 if("TRUE" STREQUAL "TRUE")
-  set(kira_SOURCE_PREFIX /home/hari/edhitha_ws/src/kira)
-  set(kira_DEVEL_PREFIX /home/hari/edhitha_ws/devel)
+  set(kira_SOURCE_PREFIX /home/hari/ROS/edhitha_ws/src/kira)
+  set(kira_DEVEL_PREFIX /home/hari/ROS/edhitha_ws/devel)
   set(kira_INSTALL_PREFIX "")
   set(kira_PREFIX ${kira_DEVEL_PREFIX})
 else()
   set(kira_SOURCE_PREFIX "")
   set(kira_DEVEL_PREFIX "")
-  set(kira_INSTALL_PREFIX /home/hari/edhitha_ws/install)
+  set(kira_INSTALL_PREFIX /home/hari/ROS/edhitha_ws/install)
   set(kira_PREFIX ${kira_INSTALL_PREFIX})
 endif()
 
@@ -91,9 +91,9 @@ endif()
 # flag project as catkin-based to distinguish if a find_package()-ed project is a catkin project
 set(kira_FOUND_CATKIN_PROJECT TRUE)
 
-if(NOT "/home/hari/edhitha_ws/src/kira/include;/usr/include/opencv4;/usr/include " STREQUAL " ")
+if(NOT "/home/hari/ROS/edhitha_ws/src/kira/include;/usr/include/opencv4;/usr/include " STREQUAL " ")
   set(kira_INCLUDE_DIRS "")
-  set(_include_dirs "/home/hari/edhitha_ws/src/kira/include;/usr/include/opencv4;/usr/include")
+  set(_include_dirs "/home/hari/ROS/edhitha_ws/src/kira/include;/usr/include/opencv4;/usr/include")
   if(NOT " " STREQUAL " ")
     set(_report "Check the issue tracker '' and consider creating a ticket if the problem has not been reported yet.")
   elseif(NOT " " STREQUAL " ")
@@ -110,7 +110,7 @@ if(NOT "/home/hari/edhitha_ws/src/kira/include;/usr/include/opencv4;/usr/include
         message(FATAL_ERROR "Project 'kira' specifies '${idir}' as an include dir, which is not found.  It does not exist in '${include}'.  ${_report}")
       endif()
     else()
-      message(FATAL_ERROR "Project 'kira' specifies '${idir}' as an include dir, which is not found.  It does neither exist as an absolute directory nor in '/home/hari/edhitha_ws/src/kira/${idir}'.  ${_report}")
+      message(FATAL_ERROR "Project 'kira' specifies '${idir}' as an include dir, which is not found.  It does neither exist as an absolute directory nor in '/home/hari/ROS/edhitha_ws/src/kira/${idir}'.  ${_report}")
     endif()
     _list_append_unique(kira_INCLUDE_DIRS ${include})
   endforeach()
@@ -154,7 +154,7 @@ foreach(library ${libraries})
     set(lib_path "")
     set(lib "${library}-NOTFOUND")
     # since the path where the library is found is returned we have to iterate over the paths manually
-    foreach(path /home/hari/edhitha_ws/devel/lib;/home/hari/edhitha_ws/devel/lib;/opt/ros/noetic/lib)
+    foreach(path /home/hari/ROS/edhitha_ws/devel/lib;/home/hari/edhitha_ws/devel/lib;/opt/ros/noetic/lib)
       find_library(lib ${library}
         PATHS ${path}
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH)

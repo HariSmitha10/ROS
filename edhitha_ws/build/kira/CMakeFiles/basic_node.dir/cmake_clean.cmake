@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/basic_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/basic_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/basic_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/basic_node.pdb"
   "CMakeFiles/basic_node.dir/src/basic.cpp.o"
 )
 

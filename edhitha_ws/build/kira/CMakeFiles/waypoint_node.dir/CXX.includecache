@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/hari/edhitha_ws/src/kira/src/waypoint.cpp
+/home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp
 ros/ros.h
 -
 opencv2/opencv.hpp

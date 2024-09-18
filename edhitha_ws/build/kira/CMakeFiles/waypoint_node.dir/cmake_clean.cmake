@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/waypoint_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/waypoint_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node.pdb"
   "CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o"
 )
 

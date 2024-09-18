@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/hari/edhitha_ws/src/kira/src/upload.cpp
+/home/hari/ROS/edhitha_ws/src/kira/src/upload.cpp
 ros/ros.h
 -
 mavros_msgs/Waypoint.h

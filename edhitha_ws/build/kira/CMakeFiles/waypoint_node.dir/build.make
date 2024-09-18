@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/hari/edhitha_ws/src
+CMAKE_SOURCE_DIR = /home/hari/ROS/edhitha_ws/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/hari/edhitha_ws/build
+CMAKE_BINARY_DIR = /home/hari/ROS/edhitha_ws/build
 
 # Include any dependencies generated for this target.
 include kira/CMakeFiles/waypoint_node.dir/depend.make
@@ -58,17 +58,17 @@ include kira/CMakeFiles/waypoint_node.dir/progress.make
 include kira/CMakeFiles/waypoint_node.dir/flags.make
 
 kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o: kira/CMakeFiles/waypoint_node.dir/flags.make
-kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o: /home/hari/edhitha_ws/src/kira/src/waypoint.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o"
-	cd /home/hari/edhitha_ws/build/kira && /usr/lib/ccache/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o -c /home/hari/edhitha_ws/src/kira/src/waypoint.cpp
+kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o: /home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o"
+	cd /home/hari/ROS/edhitha_ws/build/kira && /usr/lib/ccache/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o -c /home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp
 
 kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/waypoint_node.dir/src/waypoint.cpp.i"
-	cd /home/hari/edhitha_ws/build/kira && /usr/lib/ccache/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hari/edhitha_ws/src/kira/src/waypoint.cpp > CMakeFiles/waypoint_node.dir/src/waypoint.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build/kira && /usr/lib/ccache/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp > CMakeFiles/waypoint_node.dir/src/waypoint.cpp.i
 
 kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s"
-	cd /home/hari/edhitha_ws/build/kira && /usr/lib/ccache/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hari/edhitha_ws/src/kira/src/waypoint.cpp -o CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build/kira && /usr/lib/ccache/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hari/ROS/edhitha_ws/src/kira/src/waypoint.cpp -o CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s
 
 # Object files for target waypoint_node
 waypoint_node_OBJECTS = \
@@ -77,146 +77,146 @@ waypoint_node_OBJECTS = \
 # External object files for target waypoint_node
 waypoint_node_EXTERNAL_OBJECTS =
 
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: kira/CMakeFiles/waypoint_node.dir/build.make
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libcv_bridge.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_calib3d.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_features2d.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_highgui.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ml.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_objdetect.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_photo.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stitching.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_video.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videoio.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_aruco.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bgsegm.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bioinspired.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ccalib.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_datasets.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_objdetect.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_superres.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dpm.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_face.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_freetype.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_fuzzy.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hdf.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hfs.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_img_hash.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_line_descriptor.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_optflow.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_phase_unwrapping.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_plot.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_quality.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_reg.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_rgbd.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_saliency.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_shape.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stereo.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_structured_light.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_superres.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_surface_matching.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_text.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_tracking.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videostab.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_viz.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ximgproc.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xobjdetect.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xphoto.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgcodecs.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libimage_transport.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libmessage_filters.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libclass_loader.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libPocoFoundation.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libdl.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libroscpp.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libpthread.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_chrono.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librosconsole.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librosconsole_log4cxx.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librosconsole_backend_interface.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/liblog4cxx.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_regex.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libxmlrpcpp.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libroslib.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librospack.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libpython3.8.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_program_options.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libtinyxml2.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libroscpp_serialization.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librostime.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_date_time.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libcpp_common.so
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stitching.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_aruco.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bgsegm.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bioinspired.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ccalib.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_objdetect.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_superres.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dpm.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_face.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_freetype.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_fuzzy.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hdf.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hfs.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_img_hash.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_line_descriptor.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_quality.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_reg.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_rgbd.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_saliency.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_shape.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stereo.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_structured_light.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_superres.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_surface_matching.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_tracking.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videostab.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_viz.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xobjdetect.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xphoto.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_highgui.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_datasets.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_plot.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_text.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ml.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_phase_unwrapping.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_optflow.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ximgproc.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_video.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videoio.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgcodecs.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_objdetect.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_calib3d.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_features2d.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_photo.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.2.0
-/home/hari/edhitha_ws/devel/lib/kira/waypoint_node: kira/CMakeFiles/waypoint_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/hari/edhitha_ws/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable /home/hari/edhitha_ws/devel/lib/kira/waypoint_node"
-	cd /home/hari/edhitha_ws/build/kira && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/waypoint_node.dir/link.txt --verbose=$(VERBOSE)
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: kira/CMakeFiles/waypoint_node.dir/build.make
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libcv_bridge.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_calib3d.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_features2d.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_highgui.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ml.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_objdetect.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_photo.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stitching.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_video.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videoio.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_aruco.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bgsegm.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bioinspired.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ccalib.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_datasets.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_objdetect.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_superres.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dpm.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_face.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_freetype.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_fuzzy.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hdf.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hfs.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_img_hash.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_line_descriptor.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_optflow.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_phase_unwrapping.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_plot.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_quality.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_reg.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_rgbd.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_saliency.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_shape.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stereo.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_structured_light.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_superres.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_surface_matching.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_text.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_tracking.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videostab.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_viz.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ximgproc.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xobjdetect.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xphoto.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgcodecs.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libimage_transport.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libmessage_filters.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libclass_loader.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libPocoFoundation.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libdl.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libroscpp.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libpthread.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_chrono.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librosconsole.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librosconsole_log4cxx.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librosconsole_backend_interface.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/liblog4cxx.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_regex.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libxmlrpcpp.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libroslib.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librospack.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libpython3.8.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_program_options.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libtinyxml2.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libroscpp_serialization.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/librostime.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_date_time.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /opt/ros/noetic/lib/libcpp_common.so
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stitching.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_aruco.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bgsegm.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_bioinspired.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ccalib.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_objdetect.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn_superres.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dpm.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_face.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_freetype.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_fuzzy.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hdf.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_hfs.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_img_hash.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_line_descriptor.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_quality.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_reg.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_rgbd.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_saliency.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_shape.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_stereo.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_structured_light.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_superres.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_surface_matching.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_tracking.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videostab.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_viz.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xobjdetect.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_xphoto.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_highgui.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_datasets.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_plot.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_text.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_dnn.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ml.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_phase_unwrapping.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_optflow.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_ximgproc.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_video.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_videoio.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgcodecs.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_objdetect.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_calib3d.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_features2d.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_photo.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.2.0
+/home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node: kira/CMakeFiles/waypoint_node.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/hari/ROS/edhitha_ws/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable /home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node"
+	cd /home/hari/ROS/edhitha_ws/build/kira && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/waypoint_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-kira/CMakeFiles/waypoint_node.dir/build: /home/hari/edhitha_ws/devel/lib/kira/waypoint_node
+kira/CMakeFiles/waypoint_node.dir/build: /home/hari/ROS/edhitha_ws/devel/lib/kira/waypoint_node
 
 .PHONY : kira/CMakeFiles/waypoint_node.dir/build
 
 kira/CMakeFiles/waypoint_node.dir/clean:
-	cd /home/hari/edhitha_ws/build/kira && $(CMAKE_COMMAND) -P CMakeFiles/waypoint_node.dir/cmake_clean.cmake
+	cd /home/hari/ROS/edhitha_ws/build/kira && $(CMAKE_COMMAND) -P CMakeFiles/waypoint_node.dir/cmake_clean.cmake
 .PHONY : kira/CMakeFiles/waypoint_node.dir/clean
 
 kira/CMakeFiles/waypoint_node.dir/depend:
-	cd /home/hari/edhitha_ws/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/hari/edhitha_ws/src /home/hari/edhitha_ws/src/kira /home/hari/edhitha_ws/build /home/hari/edhitha_ws/build/kira /home/hari/edhitha_ws/build/kira/CMakeFiles/waypoint_node.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/hari/ROS/edhitha_ws/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/hari/ROS/edhitha_ws/src /home/hari/ROS/edhitha_ws/src/kira /home/hari/ROS/edhitha_ws/build /home/hari/ROS/edhitha_ws/build/kira /home/hari/ROS/edhitha_ws/build/kira/CMakeFiles/waypoint_node.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : kira/CMakeFiles/waypoint_node.dir/depend
 

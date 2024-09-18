@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/upload_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/upload_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/upload_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/upload_node.pdb"
   "CMakeFiles/upload_node.dir/src/upload.cpp.o"
 )
 

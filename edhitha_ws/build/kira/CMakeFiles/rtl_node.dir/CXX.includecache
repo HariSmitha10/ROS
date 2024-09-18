@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/hari/edhitha_ws/src/kira/src/rtl.cpp
+/home/hari/ROS/edhitha_ws/src/kira/src/rtl.cpp
 ros/ros.h
 -
 mavros_msgs/SetMode.h

@@ -67,14 +67,14 @@ set(kira_CONFIG_INCLUDED TRUE)
 
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
-  set(kira_SOURCE_PREFIX /home/hari/edhitha_ws/src/kira)
-  set(kira_DEVEL_PREFIX /home/hari/edhitha_ws/devel)
+  set(kira_SOURCE_PREFIX /home/hari/ROS/edhitha_ws/src/kira)
+  set(kira_DEVEL_PREFIX /home/hari/ROS/edhitha_ws/devel)
   set(kira_INSTALL_PREFIX "")
   set(kira_PREFIX ${kira_DEVEL_PREFIX})
 else()
   set(kira_SOURCE_PREFIX "")
   set(kira_DEVEL_PREFIX "")
-  set(kira_INSTALL_PREFIX /home/hari/edhitha_ws/install)
+  set(kira_INSTALL_PREFIX /home/hari/ROS/edhitha_ws/install)
   set(kira_PREFIX ${kira_INSTALL_PREFIX})
 endif()
 
@@ -154,7 +154,7 @@ foreach(library ${libraries})
     set(lib_path "")
     set(lib "${library}-NOTFOUND")
     # since the path where the library is found is returned we have to iterate over the paths manually
-    foreach(path /home/hari/edhitha_ws/install/lib;/home/hari/edhitha_ws/devel/lib;/opt/ros/noetic/lib)
+    foreach(path /home/hari/ROS/edhitha_ws/install/lib;/home/hari/edhitha_ws/devel/lib;/opt/ros/noetic/lib)
       find_library(lib ${library}
         PATHS ${path}
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH)

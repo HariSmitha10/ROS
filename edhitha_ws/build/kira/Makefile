@@ -48,10 +48,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/hari/edhitha_ws/src
+CMAKE_SOURCE_DIR = /home/hari/ROS/edhitha_ws/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/hari/edhitha_ws/build
+CMAKE_BINARY_DIR = /home/hari/ROS/edhitha_ws/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -113,17 +113,6 @@ rebuild_cache/fast: rebuild_cache
 
 .PHONY : rebuild_cache/fast
 
-# Special rule for the target edit_cache
-edit_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "No interactive CMake dialog available..."
-	/usr/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
-.PHONY : edit_cache
-
-# Special rule for the target edit_cache
-edit_cache/fast: edit_cache
-
-.PHONY : edit_cache/fast
-
 # Special rule for the target test
 test:
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running tests..."
@@ -135,16 +124,27 @@ test/fast: test
 
 .PHONY : test/fast
 
+# Special rule for the target edit_cache
+edit_cache:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "No interactive CMake dialog available..."
+	/usr/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+.PHONY : edit_cache
+
+# Special rule for the target edit_cache
+edit_cache/fast: edit_cache
+
+.PHONY : edit_cache/fast
+
 # The main all target
 all: cmake_check_build_system
-	cd /home/hari/edhitha_ws/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles /home/hari/edhitha_ws/build/kira/CMakeFiles/progress.marks
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/edhitha_ws/build/CMakeFiles 0
+	cd /home/hari/ROS/edhitha_ws/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles /home/hari/ROS/edhitha_ws/build/kira/CMakeFiles/progress.marks
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hari/ROS/edhitha_ws/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/clean
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/clean
 .PHONY : clean
 
 # The main clean target
@@ -154,22 +154,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/preinstall
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/preinstall
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/hari/edhitha_ws/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/hari/ROS/edhitha_ws/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 kira/CMakeFiles/roscpp_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -179,12 +179,12 @@ roscpp_generate_messages_cpp: kira/CMakeFiles/roscpp_generate_messages_cpp.dir/r
 
 # fast build rule for target.
 roscpp_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_cpp.dir/build
 .PHONY : roscpp_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/takeoff_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/takeoff_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/takeoff_node.dir/rule
 .PHONY : kira/CMakeFiles/takeoff_node.dir/rule
 
 # Convenience name for target.
@@ -194,12 +194,12 @@ takeoff_node: kira/CMakeFiles/takeoff_node.dir/rule
 
 # fast build rule for target.
 takeoff_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/build
 .PHONY : takeoff_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -209,12 +209,12 @@ std_msgs_generate_messages_lisp: kira/CMakeFiles/std_msgs_generate_messages_lisp
 
 # fast build rule for target.
 std_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
 .PHONY : std_msgs_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -224,12 +224,12 @@ sensor_msgs_generate_messages_cpp: kira/CMakeFiles/sensor_msgs_generate_messages
 
 # fast build rule for target.
 sensor_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build
 .PHONY : sensor_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_py.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_py.dir/rule
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -239,12 +239,12 @@ std_msgs_generate_messages_py: kira/CMakeFiles/std_msgs_generate_messages_py.dir
 
 # fast build rule for target.
 std_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_py.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_py.dir/build
 .PHONY : std_msgs_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -254,12 +254,12 @@ std_msgs_generate_messages_cpp: kira/CMakeFiles/std_msgs_generate_messages_cpp.d
 
 # fast build rule for target.
 std_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
 .PHONY : std_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -269,162 +269,12 @@ std_srvs_generate_messages_cpp: kira/CMakeFiles/std_srvs_generate_messages_cpp.d
 
 # fast build rule for target.
 std_srvs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_cpp.dir/build
 .PHONY : std_srvs_generate_messages_cpp/fast
 
 # Convenience name for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_eus: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_eus
-
-# fast build rule for target.
-sensor_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
-.PHONY : sensor_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_lisp: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_lisp
-
-# fast build rule for target.
-sensor_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build
-.PHONY : sensor_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
-.PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-geographic_msgs_generate_messages_py: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
-
-.PHONY : geographic_msgs_generate_messages_py
-
-# fast build rule for target.
-geographic_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build
-.PHONY : geographic_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-geometry_msgs_generate_messages_py: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-
-.PHONY : geometry_msgs_generate_messages_py
-
-# fast build rule for target.
-geometry_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-.PHONY : geometry_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_py: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_py
-
-# fast build rule for target.
-sensor_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
-.PHONY : sensor_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-kira/CMakeFiles/changemode_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/changemode_node.dir/rule
-.PHONY : kira/CMakeFiles/changemode_node.dir/rule
-
-# Convenience name for target.
-changemode_node: kira/CMakeFiles/changemode_node.dir/rule
-
-.PHONY : changemode_node
-
-# fast build rule for target.
-changemode_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/build
-.PHONY : changemode_node/fast
-
-# Convenience name for target.
-kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
-.PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-mavros_msgs_generate_messages_cpp: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
-
-.PHONY : mavros_msgs_generate_messages_cpp
-
-# fast build rule for target.
-mavros_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build
-.PHONY : mavros_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
-.PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-mavros_msgs_generate_messages_eus: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
-
-.PHONY : mavros_msgs_generate_messages_eus
-
-# fast build rule for target.
-mavros_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build
-.PHONY : mavros_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
-.PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-uuid_msgs_generate_messages_nodejs: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
-
-.PHONY : uuid_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-uuid_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build
-.PHONY : uuid_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
-.PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-mavros_msgs_generate_messages_lisp: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
-
-.PHONY : mavros_msgs_generate_messages_lisp
-
-# fast build rule for target.
-mavros_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
-.PHONY : mavros_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
 kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -434,12 +284,177 @@ sensor_msgs_generate_messages_nodejs: kira/CMakeFiles/sensor_msgs_generate_messa
 
 # fast build rule for target.
 sensor_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
 .PHONY : sensor_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_eus: kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_eus
+
+# fast build rule for target.
+sensor_msgs_generate_messages_eus/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
+.PHONY : sensor_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_lisp: kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_lisp
+
+# fast build rule for target.
+sensor_msgs_generate_messages_lisp/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build
+.PHONY : sensor_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+kira/CMakeFiles/rosdemo2_node.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosdemo2_node.dir/rule
+.PHONY : kira/CMakeFiles/rosdemo2_node.dir/rule
+
+# Convenience name for target.
+rosdemo2_node: kira/CMakeFiles/rosdemo2_node.dir/rule
+
+.PHONY : rosdemo2_node
+
+# fast build rule for target.
+rosdemo2_node/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/build
+.PHONY : rosdemo2_node/fast
+
+# Convenience name for target.
+kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
+.PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+geographic_msgs_generate_messages_py: kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/rule
+
+.PHONY : geographic_msgs_generate_messages_py
+
+# fast build rule for target.
+geographic_msgs_generate_messages_py/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_py.dir/build
+.PHONY : geographic_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+.PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+geometry_msgs_generate_messages_py: kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+.PHONY : geometry_msgs_generate_messages_py
+
+# fast build rule for target.
+geometry_msgs_generate_messages_py/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+.PHONY : geometry_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+kira/CMakeFiles/changemode_node.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/changemode_node.dir/rule
+.PHONY : kira/CMakeFiles/changemode_node.dir/rule
+
+# Convenience name for target.
+changemode_node: kira/CMakeFiles/changemode_node.dir/rule
+
+.PHONY : changemode_node
+
+# fast build rule for target.
+changemode_node/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/build
+.PHONY : changemode_node/fast
+
+# Convenience name for target.
+kira/CMakeFiles/simpletakeoff_node.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/simpletakeoff_node.dir/rule
+.PHONY : kira/CMakeFiles/simpletakeoff_node.dir/rule
+
+# Convenience name for target.
+simpletakeoff_node: kira/CMakeFiles/simpletakeoff_node.dir/rule
+
+.PHONY : simpletakeoff_node
+
+# fast build rule for target.
+simpletakeoff_node/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/build
+.PHONY : simpletakeoff_node/fast
+
+# Convenience name for target.
+kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
+.PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+mavros_msgs_generate_messages_cpp: kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule
+
+.PHONY : mavros_msgs_generate_messages_cpp
+
+# fast build rule for target.
+mavros_msgs_generate_messages_cpp/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build
+.PHONY : mavros_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
+.PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+mavros_msgs_generate_messages_eus: kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/rule
+
+.PHONY : mavros_msgs_generate_messages_eus
+
+# fast build rule for target.
+mavros_msgs_generate_messages_eus/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build
+.PHONY : mavros_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
+.PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+uuid_msgs_generate_messages_nodejs: kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/rule
+
+.PHONY : uuid_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+uuid_msgs_generate_messages_nodejs/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_nodejs.dir/build
+.PHONY : uuid_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
+.PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+mavros_msgs_generate_messages_lisp: kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : mavros_msgs_generate_messages_lisp
+
+# fast build rule for target.
+mavros_msgs_generate_messages_lisp/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
+.PHONY : mavros_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
 kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -449,12 +464,12 @@ std_msgs_generate_messages_nodejs: kira/CMakeFiles/std_msgs_generate_messages_no
 
 # fast build rule for target.
 std_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
 .PHONY : std_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -464,12 +479,12 @@ geometry_msgs_generate_messages_eus: kira/CMakeFiles/geometry_msgs_generate_mess
 
 # fast build rule for target.
 geometry_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
 .PHONY : geometry_msgs_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -479,12 +494,12 @@ mavros_msgs_generate_messages_nodejs: kira/CMakeFiles/mavros_msgs_generate_messa
 
 # fast build rule for target.
 mavros_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
 .PHONY : mavros_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/rule
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -494,12 +509,12 @@ uuid_msgs_generate_messages_py: kira/CMakeFiles/uuid_msgs_generate_messages_py.d
 
 # fast build rule for target.
 uuid_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_py.dir/build
 .PHONY : uuid_msgs_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/get_mode_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/get_mode_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/get_mode_node.dir/rule
 .PHONY : kira/CMakeFiles/get_mode_node.dir/rule
 
 # Convenience name for target.
@@ -509,12 +524,12 @@ get_mode_node: kira/CMakeFiles/get_mode_node.dir/rule
 
 # fast build rule for target.
 get_mode_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/build
 .PHONY : get_mode_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/rule
 .PHONY : kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -524,12 +539,12 @@ mavros_msgs_generate_messages_py: kira/CMakeFiles/mavros_msgs_generate_messages_
 
 # fast build rule for target.
 mavros_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/mavros_msgs_generate_messages_py.dir/build
 .PHONY : mavros_msgs_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_msgs_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/std_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -539,12 +554,12 @@ std_msgs_generate_messages_eus: kira/CMakeFiles/std_msgs_generate_messages_eus.d
 
 # fast build rule for target.
 std_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_msgs_generate_messages_eus.dir/build
 .PHONY : std_msgs_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -554,12 +569,12 @@ geographic_msgs_generate_messages_eus: kira/CMakeFiles/geographic_msgs_generate_
 
 # fast build rule for target.
 geographic_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_eus.dir/build
 .PHONY : geographic_msgs_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/change_mode_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/change_mode_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/change_mode_node.dir/rule
 .PHONY : kira/CMakeFiles/change_mode_node.dir/rule
 
 # Convenience name for target.
@@ -569,12 +584,12 @@ change_mode_node: kira/CMakeFiles/change_mode_node.dir/rule
 
 # fast build rule for target.
 change_mode_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/build
 .PHONY : change_mode_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -584,12 +599,12 @@ geographic_msgs_generate_messages_nodejs: kira/CMakeFiles/geographic_msgs_genera
 
 # fast build rule for target.
 geographic_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build
 .PHONY : geographic_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -599,12 +614,12 @@ std_srvs_generate_messages_lisp: kira/CMakeFiles/std_srvs_generate_messages_lisp
 
 # fast build rule for target.
 std_srvs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_lisp.dir/build
 .PHONY : std_srvs_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -614,12 +629,12 @@ uuid_msgs_generate_messages_lisp: kira/CMakeFiles/uuid_msgs_generate_messages_li
 
 # fast build rule for target.
 uuid_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build
 .PHONY : uuid_msgs_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -629,12 +644,12 @@ rosgraph_msgs_generate_messages_cpp: kira/CMakeFiles/rosgraph_msgs_generate_mess
 
 # fast build rule for target.
 rosgraph_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
 .PHONY : rosgraph_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -644,12 +659,12 @@ geometry_msgs_generate_messages_nodejs: kira/CMakeFiles/geometry_msgs_generate_m
 
 # fast build rule for target.
 geometry_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
 .PHONY : geometry_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/waypoint_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoint_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoint_node.dir/rule
 .PHONY : kira/CMakeFiles/waypoint_node.dir/rule
 
 # Convenience name for target.
@@ -659,12 +674,12 @@ waypoint_node: kira/CMakeFiles/waypoint_node.dir/rule
 
 # fast build rule for target.
 waypoint_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/build
 .PHONY : waypoint_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -674,12 +689,12 @@ geometry_msgs_generate_messages_cpp: kira/CMakeFiles/geometry_msgs_generate_mess
 
 # fast build rule for target.
 geometry_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build
 .PHONY : geometry_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/rtl_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rtl_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rtl_node.dir/rule
 .PHONY : kira/CMakeFiles/rtl_node.dir/rule
 
 # Convenience name for target.
@@ -689,12 +704,12 @@ rtl_node: kira/CMakeFiles/rtl_node.dir/rule
 
 # fast build rule for target.
 rtl_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/build
 .PHONY : rtl_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -704,12 +719,12 @@ geometry_msgs_generate_messages_lisp: kira/CMakeFiles/geometry_msgs_generate_mes
 
 # fast build rule for target.
 geometry_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
 .PHONY : geometry_msgs_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -719,12 +734,12 @@ uuid_msgs_generate_messages_cpp: kira/CMakeFiles/uuid_msgs_generate_messages_cpp
 
 # fast build rule for target.
 uuid_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build
 .PHONY : uuid_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -734,12 +749,12 @@ uuid_msgs_generate_messages_eus: kira/CMakeFiles/uuid_msgs_generate_messages_eus
 
 # fast build rule for target.
 uuid_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/uuid_msgs_generate_messages_eus.dir/build
 .PHONY : uuid_msgs_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/roscpp_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -749,12 +764,12 @@ roscpp_generate_messages_eus: kira/CMakeFiles/roscpp_generate_messages_eus.dir/r
 
 # fast build rule for target.
 roscpp_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_eus.dir/build.make kira/CMakeFiles/roscpp_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_eus.dir/build.make kira/CMakeFiles/roscpp_generate_messages_eus.dir/build
 .PHONY : roscpp_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/roscpp_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -764,12 +779,12 @@ roscpp_generate_messages_lisp: kira/CMakeFiles/roscpp_generate_messages_lisp.dir
 
 # fast build rule for target.
 roscpp_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build.make kira/CMakeFiles/roscpp_generate_messages_lisp.dir/build
 .PHONY : roscpp_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/roscpp_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_py.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_py.dir/rule
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -779,12 +794,12 @@ roscpp_generate_messages_py: kira/CMakeFiles/roscpp_generate_messages_py.dir/rul
 
 # fast build rule for target.
 roscpp_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_py.dir/build.make kira/CMakeFiles/roscpp_generate_messages_py.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_py.dir/build.make kira/CMakeFiles/roscpp_generate_messages_py.dir/build
 .PHONY : roscpp_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -794,12 +809,12 @@ geographic_msgs_generate_messages_lisp: kira/CMakeFiles/geographic_msgs_generate
 
 # fast build rule for target.
 geographic_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_lisp.dir/build
 .PHONY : geographic_msgs_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_srvs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_py.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_py.dir/rule
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -809,12 +824,12 @@ std_srvs_generate_messages_py: kira/CMakeFiles/std_srvs_generate_messages_py.dir
 
 # fast build rule for target.
 std_srvs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_py.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_py.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_py.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_py.dir/build
 .PHONY : std_srvs_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -824,12 +839,12 @@ rosgraph_msgs_generate_messages_eus: kira/CMakeFiles/rosgraph_msgs_generate_mess
 
 # fast build rule for target.
 rosgraph_msgs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
 .PHONY : rosgraph_msgs_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/rule
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/rule
 
 # Convenience name for target.
@@ -839,12 +854,12 @@ rosgraph_msgs_generate_messages_lisp: kira/CMakeFiles/rosgraph_msgs_generate_mes
 
 # fast build rule for target.
 rosgraph_msgs_generate_messages_lisp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build
 .PHONY : rosgraph_msgs_generate_messages_lisp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/convertupload_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/convertupload_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/convertupload_node.dir/rule
 .PHONY : kira/CMakeFiles/convertupload_node.dir/rule
 
 # Convenience name for target.
@@ -854,12 +869,12 @@ convertupload_node: kira/CMakeFiles/convertupload_node.dir/rule
 
 # fast build rule for target.
 convertupload_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/build
 .PHONY : convertupload_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
@@ -869,12 +884,12 @@ rosgraph_msgs_generate_messages_py: kira/CMakeFiles/rosgraph_msgs_generate_messa
 
 # fast build rule for target.
 rosgraph_msgs_generate_messages_py/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
 .PHONY : rosgraph_msgs_generate_messages_py/fast
 
 # Convenience name for target.
 kira/CMakeFiles/upload_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/upload_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/upload_node.dir/rule
 .PHONY : kira/CMakeFiles/upload_node.dir/rule
 
 # Convenience name for target.
@@ -884,12 +899,12 @@ upload_node: kira/CMakeFiles/upload_node.dir/rule
 
 # fast build rule for target.
 upload_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/build
 .PHONY : upload_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_srvs_generate_messages_eus.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
 
 # Convenience name for target.
@@ -899,12 +914,12 @@ std_srvs_generate_messages_eus: kira/CMakeFiles/std_srvs_generate_messages_eus.d
 
 # fast build rule for target.
 std_srvs_generate_messages_eus/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_eus.dir/build
 .PHONY : std_srvs_generate_messages_eus/fast
 
 # Convenience name for target.
 kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -914,12 +929,12 @@ std_srvs_generate_messages_nodejs: kira/CMakeFiles/std_srvs_generate_messages_no
 
 # fast build rule for target.
 std_srvs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build
 .PHONY : std_srvs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -929,12 +944,12 @@ roscpp_generate_messages_nodejs: kira/CMakeFiles/roscpp_generate_messages_nodejs
 
 # fast build rule for target.
 roscpp_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make kira/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
 .PHONY : roscpp_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/heartbeat_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/heartbeat_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/heartbeat_node.dir/rule
 .PHONY : kira/CMakeFiles/heartbeat_node.dir/rule
 
 # Convenience name for target.
@@ -944,12 +959,12 @@ heartbeat_node: kira/CMakeFiles/heartbeat_node.dir/rule
 
 # fast build rule for target.
 heartbeat_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/build
 .PHONY : heartbeat_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/rule
 .PHONY : kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/rule
 
 # Convenience name for target.
@@ -959,12 +974,12 @@ geographic_msgs_generate_messages_cpp: kira/CMakeFiles/geographic_msgs_generate_
 
 # fast build rule for target.
 geographic_msgs_generate_messages_cpp/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build.make kira/CMakeFiles/geographic_msgs_generate_messages_cpp.dir/build
 .PHONY : geographic_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
 kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/rule
 .PHONY : kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
@@ -974,12 +989,12 @@ rosgraph_msgs_generate_messages_nodejs: kira/CMakeFiles/rosgraph_msgs_generate_m
 
 # fast build rule for target.
 rosgraph_msgs_generate_messages_nodejs/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make kira/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build
 .PHONY : rosgraph_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 kira/CMakeFiles/basic_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/basic_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/basic_node.dir/rule
 .PHONY : kira/CMakeFiles/basic_node.dir/rule
 
 # Convenience name for target.
@@ -989,12 +1004,12 @@ basic_node: kira/CMakeFiles/basic_node.dir/rule
 
 # fast build rule for target.
 basic_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/build
 .PHONY : basic_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/waypoints_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoints_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/waypoints_node.dir/rule
 .PHONY : kira/CMakeFiles/waypoints_node.dir/rule
 
 # Convenience name for target.
@@ -1004,12 +1019,12 @@ waypoints_node: kira/CMakeFiles/waypoints_node.dir/rule
 
 # fast build rule for target.
 waypoints_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/build
 .PHONY : waypoints_node/fast
 
 # Convenience name for target.
 kira/CMakeFiles/camtrig_node.dir/rule:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camtrig_node.dir/rule
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/camtrig_node.dir/rule
 .PHONY : kira/CMakeFiles/camtrig_node.dir/rule
 
 # Convenience name for target.
@@ -1019,8 +1034,38 @@ camtrig_node: kira/CMakeFiles/camtrig_node.dir/rule
 
 # fast build rule for target.
 camtrig_node/fast:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/build
 .PHONY : camtrig_node/fast
+
+# Convenience name for target.
+kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+.PHONY : kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_py: kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_py
+
+# fast build rule for target.
+sensor_msgs_generate_messages_py/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make kira/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
+.PHONY : sensor_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+kira/CMakeFiles/rosdemo_node.dir/rule:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f CMakeFiles/Makefile2 kira/CMakeFiles/rosdemo_node.dir/rule
+.PHONY : kira/CMakeFiles/rosdemo_node.dir/rule
+
+# Convenience name for target.
+rosdemo_node: kira/CMakeFiles/rosdemo_node.dir/rule
+
+.PHONY : rosdemo_node
+
+# fast build rule for target.
+rosdemo_node/fast:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/build
+.PHONY : rosdemo_node/fast
 
 src/basic.o: src/basic.cpp.o
 
@@ -1028,7 +1073,7 @@ src/basic.o: src/basic.cpp.o
 
 # target to build an object file
 src/basic.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.o
 .PHONY : src/basic.cpp.o
 
 src/basic.i: src/basic.cpp.i
@@ -1037,7 +1082,7 @@ src/basic.i: src/basic.cpp.i
 
 # target to preprocess a source file
 src/basic.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.i
 .PHONY : src/basic.cpp.i
 
 src/basic.s: src/basic.cpp.s
@@ -1046,7 +1091,7 @@ src/basic.s: src/basic.cpp.s
 
 # target to generate assembly for a file
 src/basic.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/basic_node.dir/build.make kira/CMakeFiles/basic_node.dir/src/basic.cpp.s
 .PHONY : src/basic.cpp.s
 
 src/camtrig.o: src/camtrig.cpp.o
@@ -1055,7 +1100,7 @@ src/camtrig.o: src/camtrig.cpp.o
 
 # target to build an object file
 src/camtrig.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.o
 .PHONY : src/camtrig.cpp.o
 
 src/camtrig.i: src/camtrig.cpp.i
@@ -1064,7 +1109,7 @@ src/camtrig.i: src/camtrig.cpp.i
 
 # target to preprocess a source file
 src/camtrig.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.i
 .PHONY : src/camtrig.cpp.i
 
 src/camtrig.s: src/camtrig.cpp.s
@@ -1073,7 +1118,7 @@ src/camtrig.s: src/camtrig.cpp.s
 
 # target to generate assembly for a file
 src/camtrig.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/camtrig_node.dir/build.make kira/CMakeFiles/camtrig_node.dir/src/camtrig.cpp.s
 .PHONY : src/camtrig.cpp.s
 
 src/change_mode.o: src/change_mode.cpp.o
@@ -1082,7 +1127,7 @@ src/change_mode.o: src/change_mode.cpp.o
 
 # target to build an object file
 src/change_mode.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/src/change_mode.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/src/change_mode.cpp.o
 .PHONY : src/change_mode.cpp.o
 
 src/change_mode.i: src/change_mode.cpp.i
@@ -1091,7 +1136,7 @@ src/change_mode.i: src/change_mode.cpp.i
 
 # target to preprocess a source file
 src/change_mode.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/src/change_mode.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/src/change_mode.cpp.i
 .PHONY : src/change_mode.cpp.i
 
 src/change_mode.s: src/change_mode.cpp.s
@@ -1100,7 +1145,7 @@ src/change_mode.s: src/change_mode.cpp.s
 
 # target to generate assembly for a file
 src/change_mode.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/src/change_mode.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/change_mode_node.dir/build.make kira/CMakeFiles/change_mode_node.dir/src/change_mode.cpp.s
 .PHONY : src/change_mode.cpp.s
 
 src/changemode.o: src/changemode.cpp.o
@@ -1109,7 +1154,7 @@ src/changemode.o: src/changemode.cpp.o
 
 # target to build an object file
 src/changemode.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/src/changemode.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/src/changemode.cpp.o
 .PHONY : src/changemode.cpp.o
 
 src/changemode.i: src/changemode.cpp.i
@@ -1118,7 +1163,7 @@ src/changemode.i: src/changemode.cpp.i
 
 # target to preprocess a source file
 src/changemode.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/src/changemode.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/src/changemode.cpp.i
 .PHONY : src/changemode.cpp.i
 
 src/changemode.s: src/changemode.cpp.s
@@ -1127,7 +1172,7 @@ src/changemode.s: src/changemode.cpp.s
 
 # target to generate assembly for a file
 src/changemode.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/src/changemode.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/changemode_node.dir/build.make kira/CMakeFiles/changemode_node.dir/src/changemode.cpp.s
 .PHONY : src/changemode.cpp.s
 
 src/convertupload.o: src/convertupload.cpp.o
@@ -1136,7 +1181,7 @@ src/convertupload.o: src/convertupload.cpp.o
 
 # target to build an object file
 src/convertupload.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/src/convertupload.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/src/convertupload.cpp.o
 .PHONY : src/convertupload.cpp.o
 
 src/convertupload.i: src/convertupload.cpp.i
@@ -1145,7 +1190,7 @@ src/convertupload.i: src/convertupload.cpp.i
 
 # target to preprocess a source file
 src/convertupload.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/src/convertupload.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/src/convertupload.cpp.i
 .PHONY : src/convertupload.cpp.i
 
 src/convertupload.s: src/convertupload.cpp.s
@@ -1154,7 +1199,7 @@ src/convertupload.s: src/convertupload.cpp.s
 
 # target to generate assembly for a file
 src/convertupload.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/src/convertupload.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/convertupload_node.dir/build.make kira/CMakeFiles/convertupload_node.dir/src/convertupload.cpp.s
 .PHONY : src/convertupload.cpp.s
 
 src/get_mode.o: src/get_mode.cpp.o
@@ -1163,7 +1208,7 @@ src/get_mode.o: src/get_mode.cpp.o
 
 # target to build an object file
 src/get_mode.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/src/get_mode.cpp.o
 .PHONY : src/get_mode.cpp.o
 
 src/get_mode.i: src/get_mode.cpp.i
@@ -1172,7 +1217,7 @@ src/get_mode.i: src/get_mode.cpp.i
 
 # target to preprocess a source file
 src/get_mode.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/src/get_mode.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/src/get_mode.cpp.i
 .PHONY : src/get_mode.cpp.i
 
 src/get_mode.s: src/get_mode.cpp.s
@@ -1181,7 +1226,7 @@ src/get_mode.s: src/get_mode.cpp.s
 
 # target to generate assembly for a file
 src/get_mode.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/src/get_mode.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/get_mode_node.dir/build.make kira/CMakeFiles/get_mode_node.dir/src/get_mode.cpp.s
 .PHONY : src/get_mode.cpp.s
 
 src/heartbeat.o: src/heartbeat.cpp.o
@@ -1190,7 +1235,7 @@ src/heartbeat.o: src/heartbeat.cpp.o
 
 # target to build an object file
 src/heartbeat.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.o
 .PHONY : src/heartbeat.cpp.o
 
 src/heartbeat.i: src/heartbeat.cpp.i
@@ -1199,7 +1244,7 @@ src/heartbeat.i: src/heartbeat.cpp.i
 
 # target to preprocess a source file
 src/heartbeat.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.i
 .PHONY : src/heartbeat.cpp.i
 
 src/heartbeat.s: src/heartbeat.cpp.s
@@ -1208,8 +1253,62 @@ src/heartbeat.s: src/heartbeat.cpp.s
 
 # target to generate assembly for a file
 src/heartbeat.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/heartbeat_node.dir/build.make kira/CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.s
 .PHONY : src/heartbeat.cpp.s
+
+src/rosdemo.o: src/rosdemo.cpp.o
+
+.PHONY : src/rosdemo.o
+
+# target to build an object file
+src/rosdemo.cpp.o:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.o
+.PHONY : src/rosdemo.cpp.o
+
+src/rosdemo.i: src/rosdemo.cpp.i
+
+.PHONY : src/rosdemo.i
+
+# target to preprocess a source file
+src/rosdemo.cpp.i:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.i
+.PHONY : src/rosdemo.cpp.i
+
+src/rosdemo.s: src/rosdemo.cpp.s
+
+.PHONY : src/rosdemo.s
+
+# target to generate assembly for a file
+src/rosdemo.cpp.s:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo_node.dir/build.make kira/CMakeFiles/rosdemo_node.dir/src/rosdemo.cpp.s
+.PHONY : src/rosdemo.cpp.s
+
+src/rosdemo2.o: src/rosdemo2.cpp.o
+
+.PHONY : src/rosdemo2.o
+
+# target to build an object file
+src/rosdemo2.cpp.o:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/src/rosdemo2.cpp.o
+.PHONY : src/rosdemo2.cpp.o
+
+src/rosdemo2.i: src/rosdemo2.cpp.i
+
+.PHONY : src/rosdemo2.i
+
+# target to preprocess a source file
+src/rosdemo2.cpp.i:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/src/rosdemo2.cpp.i
+.PHONY : src/rosdemo2.cpp.i
+
+src/rosdemo2.s: src/rosdemo2.cpp.s
+
+.PHONY : src/rosdemo2.s
+
+# target to generate assembly for a file
+src/rosdemo2.cpp.s:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rosdemo2_node.dir/build.make kira/CMakeFiles/rosdemo2_node.dir/src/rosdemo2.cpp.s
+.PHONY : src/rosdemo2.cpp.s
 
 src/rtl.o: src/rtl.cpp.o
 
@@ -1217,7 +1316,7 @@ src/rtl.o: src/rtl.cpp.o
 
 # target to build an object file
 src/rtl.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.o
 .PHONY : src/rtl.cpp.o
 
 src/rtl.i: src/rtl.cpp.i
@@ -1226,7 +1325,7 @@ src/rtl.i: src/rtl.cpp.i
 
 # target to preprocess a source file
 src/rtl.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.i
 .PHONY : src/rtl.cpp.i
 
 src/rtl.s: src/rtl.cpp.s
@@ -1235,8 +1334,35 @@ src/rtl.s: src/rtl.cpp.s
 
 # target to generate assembly for a file
 src/rtl.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/rtl_node.dir/build.make kira/CMakeFiles/rtl_node.dir/src/rtl.cpp.s
 .PHONY : src/rtl.cpp.s
+
+src/simpletakeoff.o: src/simpletakeoff.cpp.o
+
+.PHONY : src/simpletakeoff.o
+
+# target to build an object file
+src/simpletakeoff.cpp.o:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.o
+.PHONY : src/simpletakeoff.cpp.o
+
+src/simpletakeoff.i: src/simpletakeoff.cpp.i
+
+.PHONY : src/simpletakeoff.i
+
+# target to preprocess a source file
+src/simpletakeoff.cpp.i:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.i
+.PHONY : src/simpletakeoff.cpp.i
+
+src/simpletakeoff.s: src/simpletakeoff.cpp.s
+
+.PHONY : src/simpletakeoff.s
+
+# target to generate assembly for a file
+src/simpletakeoff.cpp.s:
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/simpletakeoff_node.dir/build.make kira/CMakeFiles/simpletakeoff_node.dir/src/simpletakeoff.cpp.s
+.PHONY : src/simpletakeoff.cpp.s
 
 src/takeoff.o: src/takeoff.cpp.o
 
@@ -1244,7 +1370,7 @@ src/takeoff.o: src/takeoff.cpp.o
 
 # target to build an object file
 src/takeoff.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/src/takeoff.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/src/takeoff.cpp.o
 .PHONY : src/takeoff.cpp.o
 
 src/takeoff.i: src/takeoff.cpp.i
@@ -1253,7 +1379,7 @@ src/takeoff.i: src/takeoff.cpp.i
 
 # target to preprocess a source file
 src/takeoff.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/src/takeoff.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/src/takeoff.cpp.i
 .PHONY : src/takeoff.cpp.i
 
 src/takeoff.s: src/takeoff.cpp.s
@@ -1262,7 +1388,7 @@ src/takeoff.s: src/takeoff.cpp.s
 
 # target to generate assembly for a file
 src/takeoff.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/src/takeoff.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/takeoff_node.dir/build.make kira/CMakeFiles/takeoff_node.dir/src/takeoff.cpp.s
 .PHONY : src/takeoff.cpp.s
 
 src/upload.o: src/upload.cpp.o
@@ -1271,7 +1397,7 @@ src/upload.o: src/upload.cpp.o
 
 # target to build an object file
 src/upload.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/src/upload.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/src/upload.cpp.o
 .PHONY : src/upload.cpp.o
 
 src/upload.i: src/upload.cpp.i
@@ -1280,7 +1406,7 @@ src/upload.i: src/upload.cpp.i
 
 # target to preprocess a source file
 src/upload.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/src/upload.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/src/upload.cpp.i
 .PHONY : src/upload.cpp.i
 
 src/upload.s: src/upload.cpp.s
@@ -1289,7 +1415,7 @@ src/upload.s: src/upload.cpp.s
 
 # target to generate assembly for a file
 src/upload.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/src/upload.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/upload_node.dir/build.make kira/CMakeFiles/upload_node.dir/src/upload.cpp.s
 .PHONY : src/upload.cpp.s
 
 src/waypoint.o: src/waypoint.cpp.o
@@ -1298,7 +1424,7 @@ src/waypoint.o: src/waypoint.cpp.o
 
 # target to build an object file
 src/waypoint.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.o
 .PHONY : src/waypoint.cpp.o
 
 src/waypoint.i: src/waypoint.cpp.i
@@ -1307,7 +1433,7 @@ src/waypoint.i: src/waypoint.cpp.i
 
 # target to preprocess a source file
 src/waypoint.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.i
 .PHONY : src/waypoint.cpp.i
 
 src/waypoint.s: src/waypoint.cpp.s
@@ -1316,7 +1442,7 @@ src/waypoint.s: src/waypoint.cpp.s
 
 # target to generate assembly for a file
 src/waypoint.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoint_node.dir/build.make kira/CMakeFiles/waypoint_node.dir/src/waypoint.cpp.s
 .PHONY : src/waypoint.cpp.s
 
 src/waypoints.o: src/waypoints.cpp.o
@@ -1325,7 +1451,7 @@ src/waypoints.o: src/waypoints.cpp.o
 
 # target to build an object file
 src/waypoints.cpp.o:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.o
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.o
 .PHONY : src/waypoints.cpp.o
 
 src/waypoints.i: src/waypoints.cpp.i
@@ -1334,7 +1460,7 @@ src/waypoints.i: src/waypoints.cpp.i
 
 # target to preprocess a source file
 src/waypoints.cpp.i:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.i
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.i
 .PHONY : src/waypoints.cpp.i
 
 src/waypoints.s: src/waypoints.cpp.s
@@ -1343,7 +1469,7 @@ src/waypoints.s: src/waypoints.cpp.s
 
 # target to generate assembly for a file
 src/waypoints.cpp.s:
-	cd /home/hari/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.s
+	cd /home/hari/ROS/edhitha_ws/build && $(MAKE) -f kira/CMakeFiles/waypoints_node.dir/build.make kira/CMakeFiles/waypoints_node.dir/src/waypoints.cpp.s
 .PHONY : src/waypoints.cpp.s
 
 # Help Target
@@ -1357,6 +1483,7 @@ help:
 	@echo "... install"
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
+	@echo "... test"
 	@echo "... roscpp_generate_messages_cpp"
 	@echo "... takeoff_node"
 	@echo "... std_msgs_generate_messages_lisp"
@@ -1364,18 +1491,19 @@ help:
 	@echo "... std_msgs_generate_messages_py"
 	@echo "... std_msgs_generate_messages_cpp"
 	@echo "... std_srvs_generate_messages_cpp"
+	@echo "... edit_cache"
+	@echo "... sensor_msgs_generate_messages_nodejs"
 	@echo "... sensor_msgs_generate_messages_eus"
 	@echo "... sensor_msgs_generate_messages_lisp"
+	@echo "... rosdemo2_node"
 	@echo "... geographic_msgs_generate_messages_py"
 	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... sensor_msgs_generate_messages_py"
 	@echo "... changemode_node"
+	@echo "... simpletakeoff_node"
 	@echo "... mavros_msgs_generate_messages_cpp"
 	@echo "... mavros_msgs_generate_messages_eus"
 	@echo "... uuid_msgs_generate_messages_nodejs"
 	@echo "... mavros_msgs_generate_messages_lisp"
-	@echo "... sensor_msgs_generate_messages_nodejs"
-	@echo "... edit_cache"
 	@echo "... std_msgs_generate_messages_nodejs"
 	@echo "... geometry_msgs_generate_messages_eus"
 	@echo "... mavros_msgs_generate_messages_nodejs"
@@ -1389,7 +1517,6 @@ help:
 	@echo "... std_srvs_generate_messages_lisp"
 	@echo "... uuid_msgs_generate_messages_lisp"
 	@echo "... rosgraph_msgs_generate_messages_cpp"
-	@echo "... test"
 	@echo "... geometry_msgs_generate_messages_nodejs"
 	@echo "... waypoint_node"
 	@echo "... geometry_msgs_generate_messages_cpp"
@@ -1416,6 +1543,8 @@ help:
 	@echo "... basic_node"
 	@echo "... waypoints_node"
 	@echo "... camtrig_node"
+	@echo "... sensor_msgs_generate_messages_py"
+	@echo "... rosdemo_node"
 	@echo "... src/basic.o"
 	@echo "... src/basic.i"
 	@echo "... src/basic.s"
@@ -1437,9 +1566,18 @@ help:
 	@echo "... src/heartbeat.o"
 	@echo "... src/heartbeat.i"
 	@echo "... src/heartbeat.s"
+	@echo "... src/rosdemo.o"
+	@echo "... src/rosdemo.i"
+	@echo "... src/rosdemo.s"
+	@echo "... src/rosdemo2.o"
+	@echo "... src/rosdemo2.i"
+	@echo "... src/rosdemo2.s"
 	@echo "... src/rtl.o"
 	@echo "... src/rtl.i"
 	@echo "... src/rtl.s"
+	@echo "... src/simpletakeoff.o"
+	@echo "... src/simpletakeoff.i"
+	@echo "... src/simpletakeoff.s"
 	@echo "... src/takeoff.o"
 	@echo "... src/takeoff.i"
 	@echo "... src/takeoff.s"
@@ -1463,6 +1601,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/hari/edhitha_ws/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/hari/ROS/edhitha_ws/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

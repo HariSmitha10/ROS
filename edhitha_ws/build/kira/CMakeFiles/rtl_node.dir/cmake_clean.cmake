@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/rtl_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/rtl_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/rtl_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/rtl_node.pdb"
   "CMakeFiles/rtl_node.dir/src/rtl.cpp.o"
 )
 

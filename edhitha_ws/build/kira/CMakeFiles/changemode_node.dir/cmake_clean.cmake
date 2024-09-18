@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/changemode_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/changemode_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/changemode_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/changemode_node.pdb"
   "CMakeFiles/changemode_node.dir/src/changemode.cpp.o"
 )
 

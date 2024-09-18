@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/hari/edhitha_ws/devel/lib/kira/heartbeat_node"
-  "/home/hari/edhitha_ws/devel/lib/kira/heartbeat_node.pdb"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/heartbeat_node"
+  "/home/hari/ROS/edhitha_ws/devel/lib/kira/heartbeat_node.pdb"
   "CMakeFiles/heartbeat_node.dir/src/heartbeat.cpp.o"
 )
 
